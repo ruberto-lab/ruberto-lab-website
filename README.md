@@ -5,6 +5,6 @@
 
   # Ruberto Lab @ Florida State University
 
-  Visit **[www.rubertolab.com](http://www.rubertolab.com)** 
+  Visit **[www.rubertolab.com](https://www.rubertolab.com)**
 
   _Built with [LWT](https://greene-lab.gitbook.io/lab-website-template-docs)_
