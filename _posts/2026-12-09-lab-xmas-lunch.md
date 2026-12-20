@@ -12,7 +12,7 @@ The Ruberto Lab marked the end of the fall semester and celebrated the holiday s
 <!-- excerpt end -->
 
 {% include figure.html
-  image="images/rubertolab-xmax-lunch-2026.jpg"
+  image="images/rubertolab-xmas-lunch-2026.jpg"
   caption="Ruberto Lab holiday lunch, December 2026."
   width="80%"
 %}
