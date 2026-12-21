@@ -14,6 +14,13 @@ nav:
   width: 100%;
 }
 
+.research-navigation .research-nav-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin: 0;
+}
+
 .research-navigation a {
   display: flex;
   flex-direction: column;
@@ -63,14 +70,18 @@ Our research is organized around four interconnected themes in the biology, path
 <div class="research-navigation" role="navigation" aria-label="Research themes">
 
   <a href="#research-host">
-    {% include icon.html icon="fa-solid fa-microscope" %}
-    <span>Host–Parasite Interactions</span>
-  </a>
+  <img class="research-nav-icon"
+       src="{{ '/images/icon-host-parasite.png' | relative_url }}"
+       alt="">
+  <span>Host–Parasite Interactions</span>
+</a>
 
-  <a href="#research-dormancy">
-    {% include icon.html icon="fa-solid fa-moon" %}
-    <span>Parasite Dormancy and Relapse</span>
-  </a>
+<a href="#research-dormancy">
+  <img class="research-nav-icon"
+       src="{{ '/images/icon-dormancy-relapse.png' | relative_url }}"
+       alt="">
+  <span>Parasite Dormancy and Relapse</span>
+</a>
 
   <a href="#research-resistance">
     {% include icon.html icon="fa-solid fa-shield-virus" %}
