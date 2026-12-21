@@ -151,8 +151,8 @@ research_themes:
 .research-navigation .research-nav-fallback {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 56px;
   font-size: 30px;
 }
 
@@ -524,6 +524,37 @@ Our research is organized around four interconnected themes in the biology, path
 </div>
 
 {% endfor %}
+
+
+<!-- ==================================================
+     RESEARCH RESOURCES
+     ================================================== -->
+
+{% include section.html %}
+
+<div id="research-resources" class="research-theme"></div>
+
+## Research Resources
+
+We support open and reproducible research by sharing publicly available datasets, computational tools, and interactive resources.
+
+### PlaViSCA
+
+An integrated *Plasmodium vivax* single-cell transcriptomic atlas spanning the blood, liver, and mosquito stages of the parasite life cycle.
+
+[Explore PlaViSCA](https://plavisca.pasteur.cloud/) | 
+
+### Publicly Available Datasets
+
+| Dataset | Data type | Access |
+|---|---|---|
+| *P. vivax*-infected hepatocyte data | scRNA-seq | [Zenodo](http://doi.org/10.5281/zenodo.6463337) |
+| *P. vivax* sporozoite data | scRNA-seq | [Zenodo](http://doi.org/10.5281/zenodo.6474355) |
+| *P. berghei* sporozoite data | scRNA-seq | [Zenodo](https://doi.org/10.5281/zenodo.4165032) |
+
+### Computational Tools and Workflows
+
+Access our publicly available analytical pipelines, scripts, and documentation through [GitHub](https://github.com/ruberto-lab).
 
 
 <!-- ==================================================
