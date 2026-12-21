@@ -71,14 +71,14 @@ Our research is organized around four interconnected themes in the biology, path
 
   <a href="#research-host">
   <img class="research-nav-icon"
-       src="{{ '/images/icon-host-parasite.png' | relative_url }}"
+       src="{{ '/images/Host–Parasite Interaction Schematic-2.png' | relative_url }}"
        alt="">
   <span>Host–Parasite Interactions</span>
 </a>
 
 <a href="#research-dormancy">
   <img class="research-nav-icon"
-       src="{{ '/images/icon-dormancy-relapse.png' | relative_url }}"
+       src="{{ '/images/Dormant parasite to active development-1.png' | relative_url }}"
        alt="">
   <span>Parasite Dormancy and Relapse</span>
 </a>
