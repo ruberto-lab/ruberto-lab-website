@@ -7,7 +7,7 @@ nav:
 research_themes:
   - id: research-host
     title: Host–Parasite Interactions
-    nav_image: "/images/Host–Parasite Interaction Schematic-2.png"
+    nav_image: "/images/icon-host-parasite-v2.png"
     nav_icon: "fa-solid fa-circle-nodes"
     image: "/images/research-host-parasite.jpg"
     image_alt: "Scientific imagery illustrating host–parasite interactions"
@@ -27,7 +27,7 @@ research_themes:
 
   - id: research-dormancy
     title: Parasite Dormancy and Relapse
-    nav_image: "/images/Dormant parasite to active development-1.png"
+    nav_image: "/images/icon-dormancy-relapse-v2.png"
     nav_icon: "fa-solid fa-arrows-rotate"
     image: "/images/research-dormancy.jpg"
     image_alt: "Dormant and developing liver-stage malaria parasites"
@@ -108,6 +108,10 @@ research_themes:
   gap: 16px;
   margin: 30px auto;
   width: 100%;
+}
+
+.research-navigation a[href="#research-host"] .research-nav-icon {
+  transform: scale(0.8);
 }
 
 .research-navigation a {
