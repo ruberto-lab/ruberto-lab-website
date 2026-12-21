@@ -3,22 +3,109 @@ title: Research
 nav:
   order: 1
   tooltip: Research programs and scientific interests
+
+research_themes:
+  - id: research-host
+    title: Host–Parasite Interactions
+    nav_image: "/images/Host–Parasite Interaction Schematic-2.png"
+    nav_icon: "fa-solid fa-circle-nodes"
+    image: "/images/research-host-parasite.jpg"
+    image_alt: "Scientific imagery illustrating host–parasite interactions"
+    image_title: "Host–Parasite Interactions"
+    image_context: >-
+      Microscopy and spatial molecular profiling allow us to investigate
+      interactions between parasites and host cells, providing insights into
+      parasite development and cellular responses to infection.
+    flip: false
+    question: "How do parasites interact with their hosts, and how does the host respond to infection?"
+    body: |
+      Interactions between parasites and their hosts influence parasite development, the progression of disease, and infection outcomes.
+
+      Our current research investigates how interactions between malaria parasites and liver cells (hepatocytes) influence parasite development, as well as how the brain responds to *Naegleria fowleri* infection.
+
+      By integrating high-content imaging, cellular biology, and single-cell and spatial transcriptomics, we seek to characterize host–parasite interactions at different biological scales, from individual cells to complex tissues.
+
+  - id: research-dormancy
+    title: Parasite Dormancy and Relapse
+    nav_image: "/images/Dormant parasite to active development-1.png"
+    nav_icon: "fa-solid fa-arrows-rotate"
+    image: "/images/research-dormancy.jpg"
+    image_alt: "Dormant and developing liver-stage malaria parasites"
+    image_title: "Dormant Liver-Stage Malaria Parasites"
+    image_context: >-
+      Hypnozoites are dormant liver-stage forms of malaria parasites.
+      Unlike actively developing parasites, they can persist within
+      liver cells before resuming development and giving rise to
+      relapsing infections.
+    flip: true
+    question: "How do parasites remain dormant, persist within their hosts, and contribute to recurring infections?"
+    body: |
+      The ability of parasites to persist in dormant states presents a major challenge to the control and treatment of infectious diseases.
+
+      Our current research focuses on *Plasmodium vivax*, a malaria parasite that can establish dormant liver-stage forms known as hypnozoites. These parasites can resume development and cause additional episodes of malaria without a new mosquito bite.
+
+      Using high-content imaging, which combines automated microscopy with quantitative image analysis, alongside molecular and computational approaches, we investigate the biological mechanisms governing parasite development, dormancy, and activation.
+
+      Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the **Institut Pasteur de Madagascar** and the **Institut Pasteur du Cambodge (Cambodia)**. These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.
+
+  - id: research-resistance
+    title: Drug Tolerance and Resistance
+    nav_icon: "fa-solid fa-capsules"
+    image: "/images/research-drug-resistance.jpg"
+    image_alt: "Scientific imagery illustrating malaria parasite drug tolerance"
+    image_title: "Parasite Responses to Drug Exposure"
+    image_context: >-
+      Individual parasites can exhibit differences in developmental
+      state and gene activity. Studying these differences helps us
+      investigate the biological processes associated with parasite
+      survival following drug exposure.
+    flip: false
+    question: "How do parasites survive drug exposure?"
+    body: |
+      Parasite survival following drug exposure cannot always be explained by conventional genetic mechanisms of resistance. Understanding how parasites withstand treatment is important for improving therapeutic outcomes.
+
+      Our current research focuses on *Plasmodium falciparum* and its ability to survive exposure to artemisinin and its derivatives, which are central components of current malaria treatments.
+
+      We investigate genetic and non-genetic mechanisms of parasite survival, including differences among individual parasites, transcriptional and epigenetic regulation, and reversible drug-tolerant states.
+
+  - id: research-discovery
+    title: Drug Discovery and Therapeutic Development
+    nav_icon: "fa-solid fa-flask-vial"
+    image: "/images/research-drug-discovery.jpg"
+    image_alt: "Automated liquid handling and drug discovery instrumentation"
+    image_title: "Automated Drug Discovery"
+    image_context: >-
+      Automated liquid handling and high-content imaging support
+      the evaluation of chemical compounds and assessment of their
+      biological activity. These technologies complement medicinal
+      chemistry efforts to identify potential new therapeutics.
+    flip: true
+    question: "How can we identify new treatments for parasitic infectious diseases?"
+    body: |
+      The limited availability of safe and effective treatments for several parasitic infectious diseases highlights the need for new therapeutic targets and drug candidates.
+
+      Our current drug discovery efforts focus on *Plasmodium* species and *Naegleria fowleri*, the causative agent of primary amoebic meningoencephalitis (PAM), a rare but often fatal brain infection.
+
+      We integrate automated liquid handling, high-content imaging, and computational analysis to facilitate the screening and characterization of chemical compounds.
+
+      Through collaborations with medicinal chemists at **Northeastern University**, we bring together complementary expertise in parasite biology and medicinal chemistry to characterize and refine promising compounds.
+
+      Our goal is to identify therapeutic vulnerabilities, understand how compounds act, and advance potential drug candidates toward further development.
 ---
 
 <style>
+
+/* ==================================================
+   RESEARCH NAVIGATION CARDS
+   ================================================== */
+
 .research-navigation {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 185px), 1fr));
   gap: 16px;
   margin: 30px auto;
   width: 100%;
-}
-
-.research-navigation .research-nav-icon {
-  width: 48px;
-  height: 48px;
-  object-fit: contain;
-  margin: 0;
 }
 
 .research-navigation a {
@@ -27,7 +114,8 @@ nav:
   align-items: center;
   justify-content: center;
   gap: 12px;
-  padding: 25px 15px;
+  padding: 24px 15px;
+  min-height: 115px;
   border: 1px solid #8885;
   border-radius: 8px;
   background: #8881;
@@ -44,13 +132,68 @@ nav:
   text-decoration: none;
 }
 
-.research-navigation i {
-  font-size: 28px;
+.research-navigation a:focus-visible {
+  outline: 2px solid #888;
+  outline-offset: 3px;
+}
+
+.research-navigation .research-nav-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.research-navigation .research-nav-fallback {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  font-size: 30px;
+}
+
+.research-navigation [hidden] {
+  display: none !important;
+}
+
+
+/* ==================================================
+   RESEARCH THEME LAYOUT
+   ================================================== */
+
+.research-theme {
+  scroll-margin-top: 100px;
+}
+
+.research-feature {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.research-feature.is-reversed {
+  flex-direction: row-reverse;
+}
+
+.research-media {
+  flex: 0 1 38%;
+  width: 100%;
+  min-width: 0;
+}
+
+.research-copy {
+  flex: 1 1 0%;
+  min-width: 0;
+  text-align: left;
 }
 
 .research-question {
   padding: 12px 16px;
-  margin: 0 0 20px 0;
+  margin: 0 0 20px;
   border-left: 3px solid #888;
   background: #8881;
   border-radius: 3px;
@@ -58,155 +201,372 @@ nav:
   text-align: left;
 }
 
-.research-anchor {
-  scroll-margin-top: 100px;
+
+/* ==================================================
+   INTERACTIVE IMAGE FLIP CARDS
+   ================================================== */
+
+.research-flip-card {
+  display: block;
+  position: relative;
+  width: 100%;
+  min-height: 250px;
+  aspect-ratio: 4 / 3;
+  perspective: 1000px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  cursor: pointer;
 }
+
+.research-flip-card:hover {
+  background: transparent;
+}
+
+.research-flip-card:focus-visible {
+  outline: 2px solid #888;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.research-flip-inner {
+  display: block;
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+}
+
+.research-flip-card.is-flipped .research-flip-inner {
+  transform: rotateY(180deg);
+}
+
+.research-flip-face {
+  box-sizing: border-box;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #8885;
+  border-radius: 8px;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+
+/* Front of image card */
+
+.research-flip-front {
+  justify-content: center;
+  background: #f5f5f5;
+  color: #303030;
+}
+
+.research-flip-front img {
+  display: block;
+  width: 100%;
+  height: calc(100% - 35px);
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+}
+
+.research-image-placeholder {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  color: #777;
+}
+
+.research-image-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 35px;
+  padding: 6px;
+  font-size: 12px;
+  font-weight: 400;
+  background: #e5e5e5;
+  color: #555;
+}
+
+
+/* Reverse of image card */
+
+.research-flip-back {
+  transform: rotateY(180deg);
+  background: #303030;
+  color: #fff;
+  padding: 18px;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  overflow-y: auto;
+}
+
+.research-image-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.research-image-description {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.research-image-return {
+  font-size: 12px;
+  color: #ddd;
+  margin-top: 8px;
+}
+
+
+/* ==================================================
+   MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 760px) {
+
+  .research-feature,
+  .research-feature.is-reversed {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .research-media,
+  .research-copy {
+    width: 100%;
+    flex: auto;
+  }
+
+  .research-flip-card {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-flip-inner {
+    transition: none;
+  }
+}
+
 </style>
+
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
 Our research is organized around four interconnected themes in the biology, pathogenesis, and treatment of parasitic infectious diseases. Our current work focuses primarily on malaria parasites (*Plasmodium* spp.) and the pathogenic free-living amoeba *Naegleria fowleri*.
 
-<div class="research-navigation" role="navigation" aria-label="Research themes">
 
-  <a href="#research-host">
-  <img class="research-nav-icon"
-       src="{{ '/images/Host–Parasite Interaction Schematic-2.png' | relative_url }}"
-       alt="">
-  <span>Host–Parasite Interactions</span>
-</a>
+<!-- ==================================================
+     RESEARCH THEME NAVIGATION
+     ================================================== -->
 
-<a href="#research-dormancy">
-  <img class="research-nav-icon"
-       src="{{ '/images/Dormant parasite to active development-1.png' | relative_url }}"
-       alt="">
-  <span>Parasite Dormancy and Relapse</span>
-</a>
+<div class="research-navigation"
+     role="navigation"
+     aria-label="Research themes">
 
-  <a href="#research-resistance">
-    {% include icon.html icon="fa-solid fa-shield-virus" %}
-    <span>Drug Tolerance and Resistance</span>
-  </a>
+  {% for theme in page.research_themes %}
 
-  <a href="#research-discovery">
-    {% include icon.html icon="fa-solid fa-flask" %}
-    <span>Drug Discovery and Therapeutic Development</span>
-  </a>
+    {% assign icon_file = nil %}
+
+    {% if theme.nav_image %}
+      {% assign icon_file = site.static_files
+        | where: "path", theme.nav_image
+        | first %}
+    {% endif %}
+
+    <a href="#{{ theme.id }}">
+
+      {% if icon_file %}
+
+        <img
+          class="research-nav-icon"
+          src="{{ theme.nav_image | relative_url }}"
+          alt=""
+          onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+
+      {% endif %}
+
+      <span
+        class="research-nav-fallback"
+        {% if icon_file %}hidden{% endif %}
+        aria-hidden="true">
+
+        {% include icon.html icon=theme.nav_icon %}
+
+      </span>
+
+      <span>{{ theme.title }}</span>
+
+    </a>
+
+  {% endfor %}
 
 </div>
 
-{% include section.html %}
 
-<div id="research-host" class="research-anchor"></div>
+<!-- ==================================================
+     RESEARCH THEMES
+     ================================================== -->
 
-## Host–Parasite Interactions
-
-{% capture text %}
-
-<p class="research-question">
-How do parasites interact with their hosts, and how does the host respond to infection?
-</p>
-
-Interactions between parasites and their hosts influence parasite development, the progression of disease, and infection outcomes.
-
-Our current research investigates how interactions between malaria parasites and liver cells (hepatocytes) influence parasite development, as well as how the brain responds to *Naegleria fowleri* infection.
-
-By integrating high-content imaging, cellular biology, and single-cell and spatial transcriptomics, we seek to characterize host–parasite interactions at different biological scales, from individual cells to complex tissues.
-
-{% endcapture %}
-
-<!-- Replace with images/research-host-parasite.jpg -->
-
-{% include feature.html
-  image="images/fallback.svg"
-  text=text
-%}
+{% for theme in page.research_themes %}
 
 {% include section.html %}
 
-<div id="research-dormancy" class="research-anchor"></div>
+<div class="research-theme" id="{{ theme.id }}">
 
-## Parasite Dormancy and Relapse
+  <h2>{{ theme.title }}</h2>
 
-{% capture text %}
+  <div class="research-feature {% if theme.flip %}is-reversed{% endif %}">
 
-<p class="research-question">
-How do parasites remain dormant, persist within their hosts, and contribute to recurring infections?
-</p>
+    <div class="research-media">
 
-The ability of parasites to persist in dormant states presents a major challenge to the control and treatment of infectious diseases.
+      {% assign research_image = site.static_files
+        | where: "path", theme.image
+        | first %}
 
-Our current research focuses on *Plasmodium vivax*, a malaria parasite that can establish dormant liver-stage forms known as hypnozoites. These parasites can resume development and cause additional episodes of malaria without a new mosquito bite.
+      <button
+        type="button"
+        class="research-flip-card"
+        aria-expanded="false"
+        aria-controls="{{ theme.id }}-image-context"
+        aria-label="Show image context: {{ theme.image_title | escape }}"
+        data-image-title="{{ theme.image_title | escape }}">
 
-Using high-content imaging, which combines automated microscopy with quantitative image analysis, alongside molecular and computational approaches, we investigate the biological mechanisms governing parasite development, dormancy, and activation.
+        <span class="research-flip-inner">
 
-Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the **Institut Pasteur de Madagascar** and the **Institut Pasteur du Cambodge (Cambodia)**. These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.
+          <!-- FRONT: RESEARCH IMAGE -->
 
-{% endcapture %}
+          <span class="research-flip-face research-flip-front"
+                aria-hidden="false">
 
-<!-- Replace with images/research-dormancy.jpg -->
+            {% if research_image %}
 
-{% include feature.html
-  image="images/fallback.svg"
-  text=text
-  flip=true
-%}
+              <img
+                src="{{ theme.image | relative_url }}"
+                alt="{{ theme.image_alt | escape }}"
+                loading="lazy">
 
-{% include section.html %}
+            {% else %}
 
-<div id="research-resistance" class="research-anchor"></div>
+              <span class="research-image-placeholder">
 
-## Drug Tolerance and Resistance
+                {% include icon.html icon="fa-regular fa-image" %}
 
-{% capture text %}
+                <span>Research image coming soon</span>
 
-<p class="research-question">
-How do parasites survive drug exposure?
-</p>
+              </span>
 
-Parasite survival following drug exposure cannot always be explained by conventional genetic mechanisms of resistance. Understanding how parasites withstand treatment is important for improving therapeutic outcomes.
+            {% endif %}
 
-Our current research focuses on *Plasmodium falciparum* and its ability to survive exposure to artemisinin and its derivatives, which are central components of current malaria treatments.
+            <span class="research-image-action">
+              Click for image context
+            </span>
 
-We investigate genetic and non-genetic mechanisms of parasite survival, including differences among individual parasites, transcriptional and epigenetic regulation, and reversible drug-tolerant states.
+          </span>
 
-{% endcapture %}
 
-<!-- Replace with images/research-drug-resistance.jpg -->
+          <!-- BACK: IMAGE DESCRIPTION -->
 
-{% include feature.html
-  image="images/fallback.svg"
-  text=text
-%}
+          <span class="research-flip-face research-flip-back"
+                id="{{ theme.id }}-image-context"
+                aria-hidden="true">
 
-{% include section.html %}
+            <span class="research-image-title">
+              {{ theme.image_title | escape }}
+            </span>
 
-<div id="research-discovery" class="research-anchor"></div>
+            <span class="research-image-description">
+              {{ theme.image_context | escape }}
+            </span>
 
-## Drug Discovery and Therapeutic Development
+            <span class="research-image-return">
+              Click to return to image
+            </span>
 
-{% capture text %}
+          </span>
 
-<p class="research-question">
-How can we identify new treatments for parasitic infectious diseases?
-</p>
+        </span>
 
-The limited availability of safe and effective treatments for several parasitic infectious diseases highlights the need for new therapeutic targets and drug candidates.
+      </button>
 
-Our current drug discovery efforts focus on *Plasmodium* species and *Naegleria fowleri*, the causative agent of primary amoebic meningoencephalitis (PAM), a rare but often fatal brain infection.
+    </div>
 
-We integrate automated liquid handling, high-content imaging, and computational analysis to facilitate the screening and characterization of chemical compounds.
 
-Through collaborations with medicinal chemists at **Northeastern University**, we bring together complementary expertise in parasite biology and medicinal chemistry to characterize and refine promising compounds.
+    <!-- RESEARCH THEME TEXT -->
 
-Our goal is to identify therapeutic vulnerabilities, understand how compounds act, and advance potential drug candidates toward further development.
+    <div class="research-copy">
 
-{% endcapture %}
+      <p class="research-question">
+        {{ theme.question }}
+      </p>
 
-<!-- Replace with images/research-drug-discovery.jpg -->
+      {{ theme.body | markdownify }}
 
-{% include feature.html
-  image="images/fallback.svg"
-  text=text
-  flip=true
-%}
+    </div>
+
+  </div>
+
+</div>
+
+{% endfor %}
+
+
+<!-- ==================================================
+     IMAGE FLIP INTERACTION
+     ================================================== -->
+
+<script>
+
+document.querySelectorAll(".research-flip-card").forEach(function(card) {
+
+  card.addEventListener("click", function() {
+
+    const flipped = card.classList.toggle("is-flipped");
+
+    const front = card.querySelector(".research-flip-front");
+    const back = card.querySelector(".research-flip-back");
+    const description = card.querySelector(
+      ".research-image-description"
+    );
+
+    card.setAttribute("aria-expanded", String(flipped));
+
+    front.setAttribute("aria-hidden", String(flipped));
+    back.setAttribute("aria-hidden", String(!flipped));
+
+    if (flipped) {
+
+      card.setAttribute(
+        "aria-label",
+        "Image context: " +
+        description.textContent.trim() +
+        " Select again to return to the image."
+      );
+
+    } else {
+
+      card.setAttribute(
+        "aria-label",
+        "Show image context: " + card.dataset.imageTitle
+      );
+
+    }
+
+  });
+
+});
+
+</script>
