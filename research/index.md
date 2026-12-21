@@ -50,6 +50,7 @@ research_themes:
 
   - id: research-resistance
     title: Drug Tolerance and Resistance
+    nav_image: "/images/icon-drug-resistance.png"
     nav_icon: "fa-solid fa-capsules"
     image: "/images/research-drug-resistance.jpg"
     image_alt: "Scientific imagery illustrating malaria parasite drug tolerance"
@@ -70,6 +71,7 @@ research_themes:
 
   - id: research-discovery
     title: Drug Discovery and Therapeutic Development
+    nav_image: "/images/icon-drug-discovery.png"
     nav_icon: "fa-solid fa-flask-vial"
     image: "/images/research-drug-discovery.jpg"
     image_alt: "Automated liquid handling and drug discovery instrumentation"
@@ -138,8 +140,8 @@ research_themes:
 }
 
 .research-navigation .research-nav-icon {
-  width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 56px;
   object-fit: contain;
   display: block;
   margin: 0;
