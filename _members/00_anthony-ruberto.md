@@ -11,7 +11,7 @@ links:
 ---
 
 <style>
-img[src$="images/anthony-ruberto.png"] {
+img[src$="images/Ruberto-Anthony-2026.png"] {
   transform: rotate(-10deg) scale(1.1);
   transform-origin: center;
 }
