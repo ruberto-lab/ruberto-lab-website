@@ -1,0 +1,87 @@
+.grid {
+  display: grid;
+  --repeat: 3;
+  grid-template-columns: repeat(var(--repeat), 1fr);
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin: 40px 0;
+}
+
+.grid > * {
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  margin: 0 !important;
+}
+
+@media (max-width: 750px) {
+  .grid {
+    --repeat: 2;
+  }
+}
+@media (max-width: 500px) {
+  .grid {
+    --repeat: 1;
+  }
+}
+.grid[data-style=square] {
+  align-items: center;
+}
+.grid[data-style=square] > * {
+  aspect-ratio: 1/1;
+}
+.grid[data-style=square] img {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  max-width: unset;
+  max-height: unset;
+}
+
+.grid > :where(h1, h2, h3, h4, h5, h6) {
+  display: none;
+}
+
+/* ==========================================
+   Funding Logos - Homepage Only
+   ========================================== */
+/*
+  These styles apply only to images inside
+  the funding-logos container.
+
+  Other website grids remain unchanged.
+*/
+.funding-logos .grid {
+  grid-template-columns: repeat(2, minmax(0, 140px));
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 30px 0;
+}
+
+.funding-logos .grid > * {
+  width: 100%;
+  text-align: center;
+}
+
+.funding-logos .grid img {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* Smaller screens */
+@media (max-width: 500px) {
+  .funding-logos .grid {
+    grid-template-columns: repeat(2, minmax(0, 120px));
+    gap: 20px;
+  }
+  .funding-logos .grid img {
+    width: 70px;
+  }
+}
+
+/*# sourceMappingURL=grid.css.map */
