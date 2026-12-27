@@ -10,12 +10,21 @@ research_themes:
     nav_image: "/images/icon-host-parasite-v2.png"
     nav_icon: "fa-solid fa-circle-nodes"
     image: "/images/research-host-parasite.jpg"
-    image_alt: "Scientific imagery illustrating host–parasite interactions"
-    image_title: "Host–Parasite Interactions"
+    image_alt: "Fluorescence microscopy and single-cell transcriptomic profiling of Plasmodium vivax-infected primary human hepatocytes"
+    image_title: "Host–Parasite Interactions at Single-Cell Resolution"
     image_context: >-
-      Microscopy and spatial molecular profiling allow us to investigate
-      interactions between parasites and host cells, providing insights into
-      parasite development and cellular responses to infection.
+      Fluorescence microscopy (left) shows multinucleated schizonts
+      (upper) and uninucleated hypnozoites (lower) of Plasmodium vivax
+      within primary human hepatocytes. Anti-PvUIS4 staining (green)
+      delineates the parasitophorous vacuole membrane, while blue
+      staining identifies nuclei. Red staining reveals a host factor
+      localized within the cytoplasm of infected hepatocytes and
+      within the parasite cytoplasm. Single-cell transcriptomic
+      profiles (right) highlight individual hepatocytes infected
+      with schizonts (cyan) or hypnozoites (teal).
+      Single-cell data: Ruberto et al. (2022).
+    image_source: "Ruberto et al. (2022)"
+    image_source_url: "https://doi.org/10.3389/fcimb.2022.986314"
     flip: false
     question: "How do parasites interact with their hosts, and how does the host respond to infection?"
     body: |
@@ -312,11 +321,16 @@ research_themes:
   background: #303030;
   color: #fff;
   padding: 18px;
-  justify-content: center;
+  justify-content: flex-start;
+  justify-content: safe center;
   align-items: center;
   gap: 12px;
   text-align: center;
   overflow-y: auto;
+}
+
+.research-flip-back > span {
+  flex-shrink: 0;
 }
 
 .research-image-title {
@@ -333,6 +347,29 @@ research_themes:
   font-size: 12px;
   color: #ddd;
   margin-top: 8px;
+}
+
+
+/* ==================================================
+   IMAGE SOURCE AND PUBLICATION REFERENCE
+   ================================================== */
+
+.research-image-source {
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.research-image-source a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.research-image-source a:hover {
+  opacity: 0.7;
 }
 
 
@@ -508,6 +545,27 @@ Our research is organized around four interconnected themes in the biology, path
 
       </button>
 
+
+      <!-- OPTIONAL IMAGE SOURCE -->
+
+      {% if theme.image_source_url %}
+
+        <div class="research-image-source">
+
+          Single-cell data:
+
+          <a href="{{ theme.image_source_url | escape }}"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            {{ theme.image_source | escape }}
+
+          </a>
+
+        </div>
+
+      {% endif %}
+
     </div>
 
 
@@ -546,7 +604,7 @@ We support open and reproducible research by sharing publicly available datasets
 
 An integrated *Plasmodium vivax* single-cell transcriptomic atlas spanning the blood, liver, and mosquito stages of the parasite life cycle.
 
-[Explore PlaViSCA](https://plavisca.pasteur.cloud/) | 
+[Explore PlaViSCA](https://plavisca.pasteur.cloud/)
 
 ### Publicly Available Datasets
 
