@@ -23,8 +23,6 @@ research_themes:
       profiles (right) highlight individual hepatocytes infected
       with schizonts (cyan) or hypnozoites (teal).
       Single-cell data: Ruberto et al. (2022).
-    image_source: "Ruberto et al. (2022)"
-    image_source_url: "https://doi.org/10.3389/fcimb.2022.986314"
     flip: false
     question: "How do parasites interact with their hosts, and how does the host respond to infection?"
     body: |
@@ -39,13 +37,23 @@ research_themes:
     nav_image: "/images/icon-dormancy-relapse-v2.png"
     nav_icon: "fa-solid fa-arrows-rotate"
     image: "/images/research-dormancy.jpg"
-    image_alt: "Dormant and developing liver-stage malaria parasites"
-    image_title: "Dormant Liver-Stage Malaria Parasites"
+    image_alt: "Microscopy and cellular illustrations comparing artemisinin-associated blood-stage dormancy in Plasmodium falciparum and liver-stage dormancy in Plasmodium vivax"
+    image_title: "Parasite Dormancy Across Life Stages"
     image_context: >-
-      Hypnozoites are dormant liver-stage forms of malaria parasites.
-      Unlike actively developing parasites, they can persist within
-      liver cells before resuming development and giving rise to
-      relapsing infections.
+      Giemsa-stained blood smears (left and center) show
+      *Plasmodium falciparum* parasites before and after artemisinin
+      exposure. Dormant blood-stage parasites exhibit condensed
+      chromatin and reduced cytoplasm. Fluorescence microscopy
+      (right) shows a *Plasmodium vivax* hypnozoite within a primary
+      human hepatocyte. Anti-PvUIS4 staining (green) delineates the
+      parasitophorous vacuole membrane, blue staining identifies
+      nuclei, and red staining identifies a host factor within the
+      hepatocyte cytoplasm. In contrast to drug-induced blood-stage
+      dormancy, hypnozoites represent a naturally occurring dormant
+      state that contributes to malaria relapse.
+      Blood-stage microscopy: Nature Reviews Microbiology (2020).
+      Original annotation lines were removed for presentation.
+      Cellular schematics are not drawn to scale.
     flip: true
     question: "How do parasites remain dormant, persist within their hosts, and contribute to recurring infections?"
     body: |
@@ -355,29 +363,6 @@ research_themes:
 
 
 /* ==================================================
-   IMAGE SOURCE AND PUBLICATION REFERENCE
-   ================================================== */
-
-.research-image-source {
-  font-size: 12px;
-  line-height: 1.5;
-  text-align: center;
-  margin-top: 8px;
-}
-
-.research-image-source a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  transition: opacity 0.2s ease;
-}
-
-.research-image-source a:hover {
-  opacity: 0.7;
-}
-
-
-/* ==================================================
    MOBILE RESPONSIVENESS
    ================================================== */
 
@@ -548,27 +533,6 @@ Our research is organized around four interconnected themes in the biology, path
         </span>
 
       </button>
-
-
-      <!-- OPTIONAL IMAGE SOURCE -->
-
-      {% if theme.image_source_url %}
-
-        <div class="research-image-source">
-
-          Single-cell data:
-
-          <a href="{{ theme.image_source_url | escape }}"
-             target="_blank"
-             rel="noopener noreferrer">
-
-            {{ theme.image_source | escape }}
-
-          </a>
-
-        </div>
-
-      {% endif %}
 
     </div>
 
