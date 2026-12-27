@@ -929,11 +929,16 @@
   background: #303030;
   color: #fff;
   padding: 18px;
-  justify-content: center;
+  justify-content: flex-start;
+  justify-content: safe center;
   align-items: center;
   gap: 12px;
   text-align: center;
   overflow-y: auto;
+}
+
+.research-flip-back > span {
+  flex-shrink: 0;
 }
 
 .research-image-title {
@@ -950,6 +955,29 @@
   font-size: 12px;
   color: #ddd;
   margin-top: 8px;
+}
+
+
+/* ==================================================
+   IMAGE SOURCE AND PUBLICATION REFERENCE
+   ================================================== */
+
+.research-image-source {
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.research-image-source a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.research-image-source a:hover {
+  opacity: 0.7;
 }
 
 
@@ -1123,7 +1151,7 @@
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context" aria-label="Show image context: Host–Parasite Interactions" data-image-title="Host–Parasite Interactions">
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context" aria-label="Show image context: Host–Parasite Interactions at Single-Cell Resolution" data-image-title="Host–Parasite Interactions at Single-Cell Resolution">
 
         <span class="research-flip-inner">
 
@@ -1133,7 +1161,7 @@
 
             
 
-              <img src="/images/research-host-parasite.jpg" alt="Scientific imagery illustrating host–parasite interactions" loading="lazy">
+              <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomic profiling of Plasmodium vivax-infected primary human hepatocytes" loading="lazy">
 
             
 
@@ -1149,11 +1177,11 @@
           <span class="research-flip-face research-flip-back" id="research-host-image-context" aria-hidden="true">
 
             <span class="research-image-title">
-              Host–Parasite Interactions
+              Host–Parasite Interactions at Single-Cell Resolution
             </span>
 
             <span class="research-image-description">
-              Microscopy and spatial molecular profiling allow us to investigate interactions between parasites and host cells, providing insights into parasite development and cellular responses to infection.
+              Fluorescence microscopy (left) shows multinucleated schizonts (upper) and uninucleated hypnozoites (lower) of Plasmodium vivax within primary human hepatocytes. Anti-PvUIS4 staining (green) delineates the parasitophorous vacuole membrane, while blue staining identifies nuclei. Red staining reveals a host factor localized within the cytoplasm of infected hepatocytes and within the parasite cytoplasm. Single-cell transcriptomic profiles (right) highlight individual hepatocytes infected with schizonts (cyan) or hypnozoites (teal). Single-cell data: Ruberto et al. (2022).
             </span>
 
             <span class="research-image-return">
@@ -1165,6 +1193,25 @@
         </span>
 
       </button>
+
+
+      <!-- OPTIONAL IMAGE SOURCE -->
+
+      
+
+        <div class="research-image-source">
+
+          Single-cell data:
+
+          <a href="https://doi.org/10.3389/fcimb.2022.986314" target="_blank" rel="noopener noreferrer">
+
+            Ruberto et al. (2022)
+
+          </a>
+
+        </div>
+
+      
 
     </div>
 
@@ -1254,6 +1301,11 @@
         </span>
 
       </button>
+
+
+      <!-- OPTIONAL IMAGE SOURCE -->
+
+      
 
     </div>
 
@@ -1346,6 +1398,11 @@
 
       </button>
 
+
+      <!-- OPTIONAL IMAGE SOURCE -->
+
+      
+
     </div>
 
 
@@ -1435,6 +1492,11 @@
 
       </button>
 
+
+      <!-- OPTIONAL IMAGE SOURCE -->
+
+      
+
     </div>
 
 
@@ -1489,13 +1551,7 @@
 
 <p>An integrated <em>Plasmodium vivax</em> single-cell transcriptomic atlas spanning the blood, liver, and mosquito stages of the parasite life cycle.</p>
 
-<table>
-  <tbody>
-    <tr>
-      <td><a href="https://plavisca.pasteur.cloud/">Explore PlaViSCA</a></td>
-    </tr>
-  </tbody>
-</table>
+<p><a href="https://plavisca.pasteur.cloud/">Explore PlaViSCA</a></p>
 
 <h3 id="publicly-available-datasets">Publicly Available Datasets</h3>
 
