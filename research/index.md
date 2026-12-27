@@ -13,7 +13,7 @@ research_themes:
     image_alt: "Fluorescence microscopy and single-cell transcriptomic profiling of Plasmodium vivax-infected primary human hepatocytes"
     image_title: "Host–Parasite Interactions at Single-Cell Resolution"
     image_context: >-
-       Fluorescence microscopy (left) shows multinucleated schizonts
+      Fluorescence microscopy (left) shows multinucleated schizonts
       (upper) and uninucleated hypnozoites (lower) of *Plasmodium vivax*
       within primary human hepatocytes. Anti-PvUIS4 staining (green)
       delineates the parasitophorous vacuole membrane, while blue
@@ -22,7 +22,7 @@ research_themes:
       within the parasite cytoplasm. Single-cell transcriptomic
       profiles (right) highlight individual hepatocytes infected
       with schizonts (cyan) or hypnozoites (teal).
-      Single-cell RNA-sequencing data: Ruberto et al. (2022).
+      Single-cell data: Ruberto et al. (2022).
     image_source: "Ruberto et al. (2022)"
     image_source_url: "https://doi.org/10.3389/fcimb.2022.986314"
     flip: false
@@ -341,6 +341,10 @@ research_themes:
 .research-image-description {
   font-size: 14px;
   line-height: 1.5;
+}
+
+.research-image-description em {
+  font-style: italic;
 }
 
 .research-image-return {
