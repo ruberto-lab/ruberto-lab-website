@@ -881,7 +881,9 @@
 }
 
 
-/* Front of image card */
+/* ==================================================
+   FRONT OF IMAGE CARD
+   ================================================== */
 
 .research-flip-front {
   justify-content: center;
@@ -922,7 +924,9 @@
 }
 
 
-/* Reverse of image card */
+/* ==================================================
+   REVERSE OF IMAGE CARD
+   ================================================== */
 
 .research-flip-back {
   transform: rotateY(180deg);
@@ -930,25 +934,26 @@
   color: #fff;
   padding: 18px;
   justify-content: flex-start;
-  justify-content: safe center;
   align-items: center;
   gap: 12px;
   text-align: center;
   overflow-y: auto;
-}
-
-.research-flip-back > span {
-  flex-shrink: 0;
+  scrollbar-width: thin;
+  scrollbar-color: #aaa transparent;
 }
 
 .research-image-title {
   font-size: 16px;
   font-weight: 600;
+  flex-shrink: 0;
+  margin-top: auto;
 }
 
 .research-image-description {
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.5;
+  flex-shrink: 0;
+  overflow-wrap: anywhere;
 }
 
 .research-image-description em {
@@ -959,6 +964,8 @@
   font-size: 12px;
   color: #ddd;
   margin-top: 8px;
+  margin-bottom: auto;
+  flex-shrink: 0;
 }
 
 
@@ -985,6 +992,10 @@
     margin: 0 auto;
   }
 
+  .research-image-description {
+    font-size: 13px;
+  }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -998,7 +1009,7 @@
 <h1 id="research">
 <i class="icon fa-solid fa-microscope"></i>Research</h1>
 
-<p>Our research is organized around four interconnected themes in the biology, pathogenesis, and treatment of parasitic infectious diseases. Our current work focuses primarily on malaria parasites (<em>Plasmodium</em> spp.) and the pathogenic free-living amoeba <em>Naegleria fowleri</em>.</p>
+<p>Our research is organized around three interconnected themes that link host–parasite biology, mechanisms of parasite persistence and drug resistance, and the discovery of new therapeutics. Our current work focuses primarily on malaria parasites (<em>Plasmodium</em> spp.) and the pathogenic free-living amoeba <em>Naegleria fowleri</em>.</p>
 
 <!-- ==================================================
      RESEARCH THEME NAVIGATION
@@ -1050,31 +1061,7 @@
 
       </span>
 
-      <span>Parasite Dormancy and Persistence</span>
-
-    </a>
-
-  
-
-    
-
-    
-
-    <a href="#research-resistance">
-
-      
-
-        <img class="research-nav-icon" src="/images/icon-drug-resistance.png" alt="" onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
-
-      
-
-      <span class="research-nav-fallback" hidden="" aria-hidden="true">
-
-        <i class="icon fa-solid fa-capsules"></i>
-
-      </span>
-
-      <span>Drug Tolerance and Resistance</span>
+      <span>Parasite Dormancy, Drug Tolerance and Resistance</span>
 
     </a>
 
@@ -1132,7 +1119,7 @@
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context" aria-label="Show image context: Host–Parasite Interactions at Single-Cell Resolution" data-image-title="Host–Parasite Interactions at Single-Cell Resolution">
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context" aria-label="Show image context: Host–Parasite Interactions" data-image-title="Host–Parasite Interactions">
 
         <span class="research-flip-inner">
 
@@ -1142,7 +1129,7 @@
 
             
 
-              <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomic profiling of Plasmodium vivax-infected primary human hepatocytes" loading="lazy">
+              <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomic profiles of Plasmodium vivax-infected primary hepatocytes" loading="lazy">
 
             
 
@@ -1158,11 +1145,11 @@
           <span class="research-flip-face research-flip-back" id="research-host-image-context" aria-hidden="true">
 
             <span class="research-image-title">
-              Host–Parasite Interactions at Single-Cell Resolution
+              Host–Parasite Interactions
             </span>
 
             <span class="research-image-description">
-              Fluorescence microscopy (left) shows multinucleated schizonts (upper) and uninucleated hypnozoites (lower) of <em>Plasmodium vivax</em> within primary human hepatocytes. Anti-PvUIS4 staining (green) delineates the parasitophorous vacuole membrane, while blue staining identifies nuclei. Red staining reveals a host factor localized within the cytoplasm of infected hepatocytes and within the parasite cytoplasm. Single-cell transcriptomic profiles (right) highlight individual hepatocytes infected with schizonts (cyan) or hypnozoites (teal). Single-cell data: Ruberto et al. (2022).
+              <p>Fluorescence microscopy of primary human hepatocytes infected with <em>Plasmodium vivax</em> reveals multinucleated schizonts (upper image) and uninucleate hypnozoites (lower image). The green signal corresponds to staining with a PvUIS4 antibody, highlighting the parasitophorous vacuole membrane, while blue indicates host and parasite nuclei. The red signal highlights a host factor detected within the cytoplasm of infected hepatocytes and localizing to the parasite cytoplasm. The accompanying t-SNE plots identify hepatocytes infected with schizonts (light blue) or hypnozoites (teal). Single-cell transcriptomic data: Ruberto et al. (2022), Frontiers in Cellular and Infection Microbiology, doi:10.3389/fcimb.2022.986314.</p>
 
             </span>
 
@@ -1214,7 +1201,7 @@
 
 <div class="research-theme" id="research-dormancy">
 
-  <h2>Parasite Dormancy and Persistence</h2>
+  <h2>Parasite Dormancy, Drug Tolerance and Resistance</h2>
 
   <div class="research-feature is-reversed">
 
@@ -1222,7 +1209,7 @@
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-dormancy-image-context" aria-label="Show image context: Parasite Dormancy Across Life Stages" data-image-title="Parasite Dormancy Across Life Stages">
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-dormancy-image-context" aria-label="Show image context: Blood- and Liver-Stage Parasite Dormancy" data-image-title="Blood- and Liver-Stage Parasite Dormancy">
 
         <span class="research-flip-inner">
 
@@ -1232,7 +1219,7 @@
 
             
 
-              <img src="/images/research-dormancy.jpg" alt="Microscopy and cellular illustrations comparing artemisinin-associated blood-stage dormancy in Plasmodium falciparum and liver-stage dormancy in Plasmodium vivax" loading="lazy">
+              <img src="/images/research-dormancy.jpg" alt="Comparison of drug-induced blood-stage Plasmodium falciparum dormancy and liver-stage Plasmodium vivax hypnozoites" loading="lazy">
 
             
 
@@ -1248,11 +1235,11 @@
           <span class="research-flip-face research-flip-back" id="research-dormancy-image-context" aria-hidden="true">
 
             <span class="research-image-title">
-              Parasite Dormancy Across Life Stages
+              Blood- and Liver-Stage Parasite Dormancy
             </span>
 
             <span class="research-image-description">
-              Giemsa-stained blood smears (left and center) show <em>Plasmodium falciparum</em> parasites before and after artemisinin exposure. Dormant blood-stage parasites exhibit condensed chromatin and reduced cytoplasm. Resumption of parasite development following drug exposure may contribute to recrudescence. Fluorescence microscopy (right) shows a <em>Plasmodium vivax</em> hypnozoite within a primary human hepatocyte. Anti-PvUIS4 staining (green) delineates the parasitophorous vacuole membrane, blue staining identifies nuclei, and red staining identifies a host factor within the hepatocyte cytoplasm. Activation of hypnozoites can give rise to malaria relapse. Blood-stage microscopy: Adapted from Barett, Kyle, et al. Nat Rev Micro. (2020) Cellular schematics are not drawn to scale.
+              <p>Giemsa-stained blood-stage <em>Plasmodium falciparum</em> parasites before and after artemisinin exposure illustrate morphological changes associated with drug-induced dormancy, including reduced cytoplasm and condensed chromatin. The fluorescence microscopy image shows a <em>Plasmodium vivax</em> hypnozoite within a hepatocyte. The green signal highlights the parasitophorous vacuole membrane stained with a PvUIS4 antibody, while blue indicates nuclei. Resumption of blood-stage parasite growth following treatment can lead to recrudescence, whereas activation of hypnozoites can lead to malaria relapse. Blood-stage microscopy adapted from Nature Reviews Microbiology (2020). Accompanying schematics are not to scale.</p>
 
             </span>
 
@@ -1274,106 +1261,16 @@
     <div class="research-copy">
 
       <p class="research-question">
-        How do parasites enter dormant states, persist within their hosts, and contribute to recurring infections?
+        How do parasites persist within their hosts and survive drug treatment?
       </p>
 
-      <p>The ability of parasites to enter dormant states and persist within their hosts presents a major challenge to the control and treatment of infectious diseases.</p>
+      <p>The ability of parasites to persist within their hosts and survive drug exposure presents a major challenge to the treatment, control, and elimination of parasitic infectious diseases. Parasite survival can involve genetic mechanisms of resistance, as well as non-genetic processes such as dormancy and reversible drug-tolerant states.</p>
 
-<p>Our current research investigates distinct forms of dormancy in malaria parasites. <em>Plasmodium vivax</em> establishes dormant liver-stage forms known as hypnozoites, which can resume development and cause recurring episodes of malaria (relapse) without a new mosquito bite. Blood-stage parasites of <em>Plasmodium falciparum</em> can enter transient dormant states following exposure to antimalarial drugs, potentially contributing to the recurrence of infection after treatment (recrudescence).</p>
+<p>Our current research investigates the cellular and molecular mechanisms governing dormancy in liver-stage <em>Plasmodium vivax</em> and responses to antimalarial drug exposure in blood-stage <em>Plasmodium falciparum</em>. These include biological processes associated with the persistence and activation of hypnozoites, as well as the survival and subsequent resumption of growth of parasites following drug exposure.</p>
 
-<p>Using high-content imaging, which combines automated microscopy with quantitative image analysis, alongside molecular and computational approaches, we investigate the biological mechanisms governing entry into dormancy, parasite persistence, and the resumption of development.</p>
+<p>By integrating high-content imaging, cellular and molecular biology, single-cell transcriptomics, and epigenomic approaches, we investigate how parasite heterogeneity and regulatory mechanisms contribute to persistence, drug tolerance, and resistance.</p>
 
-<p>Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the Institut Pasteur de Madagascar and the Institut Pasteur du Cambodge (Cambodia). These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.</p>
-
-
-    </div>
-
-  </div>
-
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<div class="research-theme" id="research-resistance">
-
-  <h2>Drug Tolerance and Resistance</h2>
-
-  <div class="research-feature ">
-
-    <div class="research-media">
-
-      
-
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-resistance-image-context" aria-label="Show image context: Parasite Responses to Drug Exposure" data-image-title="Parasite Responses to Drug Exposure">
-
-        <span class="research-flip-inner">
-
-          <!-- FRONT: RESEARCH IMAGE -->
-
-          <span class="research-flip-face research-flip-front" aria-hidden="false">
-
-            
-
-              <img src="/images/research-drug-resistance.jpg" alt="Scientific imagery illustrating malaria parasite drug tolerance" loading="lazy">
-
-            
-
-            <span class="research-image-action">
-              Click for image context
-            </span>
-
-          </span>
-
-
-          <!-- BACK: IMAGE DESCRIPTION -->
-
-          <span class="research-flip-face research-flip-back" id="research-resistance-image-context" aria-hidden="true">
-
-            <span class="research-image-title">
-              Parasite Responses to Drug Exposure
-            </span>
-
-            <span class="research-image-description">
-              Individual parasites can exhibit differences in developmental state and gene activity. Studying these differences helps us investigate the biological processes associated with parasite survival following drug exposure.
-
-            </span>
-
-            <span class="research-image-return">
-              Click to return to image
-            </span>
-
-          </span>
-
-        </span>
-
-      </button>
-
-    </div>
-
-
-    <!-- RESEARCH THEME TEXT -->
-
-    <div class="research-copy">
-
-      <p class="research-question">
-        How do parasites survive drug exposure?
-      </p>
-
-      <p>Parasite survival following drug exposure cannot always be explained by conventional genetic mechanisms of resistance. Understanding how parasites withstand treatment is important for improving therapeutic outcomes.</p>
-
-<p>Our current research focuses on <em>Plasmodium falciparum</em> and its ability to survive exposure to artemisinin and its derivatives, which are central components of current malaria treatments.</p>
-
-<p>We investigate genetic and non-genetic mechanisms of parasite survival, including differences among individual parasites, transcriptional and epigenetic regulation, and reversible drug-tolerant states.</p>
+<p>Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the <strong>Institut Pasteur de Madagascar</strong> and the <strong>Institut Pasteur du Cambodge (Cambodia)</strong>. These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.</p>
 
 
     </div>
@@ -1398,13 +1295,13 @@
 
   <h2>Drug Discovery and Therapeutic Development</h2>
 
-  <div class="research-feature is-reversed">
+  <div class="research-feature ">
 
     <div class="research-media">
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-discovery-image-context" aria-label="Show image context: Automated Drug Discovery" data-image-title="Automated Drug Discovery">
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-discovery-image-context" aria-label="Show image context: Integrated Drug Discovery Workflow" data-image-title="Integrated Drug Discovery Workflow">
 
         <span class="research-flip-inner">
 
@@ -1414,7 +1311,7 @@
 
             
 
-              <img src="/images/research-drug-discovery.jpg" alt="Automated liquid handling and drug discovery instrumentation" loading="lazy">
+              <img src="/images/research-drug-discovery.jpg" alt="Integrated drug discovery workflow featuring medicinal chemistry, automated screening, pin-tool compound transfer, 384-well microplates, high-content imaging, and quantitative analysis" loading="lazy">
 
             
 
@@ -1430,11 +1327,11 @@
           <span class="research-flip-face research-flip-back" id="research-discovery-image-context" aria-hidden="true">
 
             <span class="research-image-title">
-              Automated Drug Discovery
+              Integrated Drug Discovery Workflow
             </span>
 
             <span class="research-image-description">
-              Automated liquid handling and high-content imaging support the evaluation of chemical compounds and assessment of their biological activity. These technologies complement medicinal chemistry efforts to identify potential new therapeutics.
+              <p>This conceptual montage illustrates the iterative nature of antiparasitic drug discovery, integrating medicinal chemistry, automated liquid handling, pin-tool compound transfer, and screening in 384-well microplates. Microscopy, high-content imaging, quantitative analysis, and machine learning support the characterization of parasite responses to chemical compounds. The monitor displays a screening heatmap, while the colored dose–response curves illustrate potential differences in parasite susceptibility. Shaded ribbons represent conceptual biological variability between replicates. The molecular scaffolds, reconstructed instrument and microscopy imagery, and dose–response curves are illustrative; the curves do not represent experimental measurements.</p>
 
             </span>
 
@@ -1463,7 +1360,7 @@
 
 <p>Our current drug discovery efforts focus on <em>Plasmodium</em> species and <em>Naegleria fowleri</em>, the causative agent of primary amoebic meningoencephalitis (PAM), a rare but often fatal brain infection.</p>
 
-<p>We integrate automated liquid handling, high-content imaging, and computational analysis to facilitate the screening and characterization of chemical compounds.</p>
+<p>We integrate automated liquid handling, high-throughput phenotypic screening, and high-content imaging to evaluate the biological activity of chemical compounds. Computational approaches, including quantitative image analysis and machine learning, support the characterization of parasite responses and the identification of promising compounds.</p>
 
 <p>Through collaborations with medicinal chemists at <strong>Northeastern University</strong>, we bring together complementary expertise in parasite biology and medicinal chemistry to characterize and refine promising compounds.</p>
 
@@ -1519,13 +1416,13 @@
       <td>
 <em>P. vivax</em>-infected hepatocyte data</td>
       <td>scRNA-seq</td>
-      <td><a href="http://doi.org/10.5281/zenodo.6463337">Zenodo</a></td>
+      <td><a href="https://doi.org/10.5281/zenodo.6463337">Zenodo</a></td>
     </tr>
     <tr>
       <td>
 <em>P. vivax</em> sporozoite data</td>
       <td>scRNA-seq</td>
-      <td><a href="http://doi.org/10.5281/zenodo.6474355">Zenodo</a></td>
+      <td><a href="https://doi.org/10.5281/zenodo.6474355">Zenodo</a></td>
     </tr>
     <tr>
       <td>
@@ -1564,6 +1461,8 @@ document.querySelectorAll(".research-flip-card").forEach(function(card) {
     back.setAttribute("aria-hidden", String(!flipped));
 
     if (flipped) {
+
+      back.scrollTop = 0;
 
       card.setAttribute(
         "aria-label",
