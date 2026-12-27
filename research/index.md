@@ -33,7 +33,7 @@ research_themes:
       By integrating high-content imaging, cellular biology, and single-cell and spatial transcriptomics, we seek to characterize host–parasite interactions at different biological scales, from individual cells to complex tissues.
 
   - id: research-dormancy
-    title: Parasite Dormancy and Relapse
+    title: Parasite Dormancy and Persistence
     nav_image: "/images/icon-dormancy-relapse-v2.png"
     nav_icon: "fa-solid fa-arrows-rotate"
     image: "/images/research-dormancy.jpg"
@@ -43,27 +43,27 @@ research_themes:
       Giemsa-stained blood smears (left and center) show
       *Plasmodium falciparum* parasites before and after artemisinin
       exposure. Dormant blood-stage parasites exhibit condensed
-      chromatin and reduced cytoplasm. Fluorescence microscopy
-      (right) shows a *Plasmodium vivax* hypnozoite within a primary
-      human hepatocyte. Anti-PvUIS4 staining (green) delineates the
-      parasitophorous vacuole membrane, blue staining identifies
-      nuclei, and red staining identifies a host factor within the
-      hepatocyte cytoplasm. In contrast to drug-induced blood-stage
-      dormancy, hypnozoites represent a naturally occurring dormant
-      state that contributes to malaria relapse.
-      Blood-stage microscopy: Nature Reviews Microbiology (2020).
-      Original annotation lines were removed for presentation.
+      chromatin and reduced cytoplasm. Resumption of parasite
+      development following drug exposure may contribute to
+      recrudescence. Fluorescence microscopy (right) shows a
+      *Plasmodium vivax* hypnozoite within a primary human hepatocyte.
+      Anti-PvUIS4 staining (green) delineates the parasitophorous
+      vacuole membrane, blue staining identifies nuclei, and red
+      staining identifies a host factor within the hepatocyte
+      cytoplasm. Activation of hypnozoites can give rise to malaria
+      relapse.
+      Blood-stage microscopy: Adapted from Barett, Kyle, et al. Nat Rev Micro. (2020)
       Cellular schematics are not drawn to scale.
     flip: true
-    question: "How do parasites remain dormant, persist within their hosts, and contribute to recurring infections?"
+    question: "How do parasites enter dormant states, persist within their hosts, and contribute to recurring infections?"
     body: |
-      The ability of parasites to persist in dormant states presents a major challenge to the control and treatment of infectious diseases.
+      The ability of parasites to enter dormant states and persist within their hosts presents a major challenge to the control and treatment of infectious diseases.
 
-      Our current research focuses on *Plasmodium vivax*, a malaria parasite that can establish dormant liver-stage forms known as hypnozoites. These parasites can resume development and cause additional episodes of malaria without a new mosquito bite.
+      Our current research investigates distinct forms of dormancy in malaria parasites. *Plasmodium vivax* establishes dormant liver-stage forms known as hypnozoites, which can resume development and cause recurring episodes of malaria (relapse) without a new mosquito bite. Blood-stage parasites of *Plasmodium falciparum* can enter transient dormant states following exposure to antimalarial drugs, potentially contributing to the recurrence of infection after treatment (recrudescence).
 
-      Using high-content imaging, which combines automated microscopy with quantitative image analysis, alongside molecular and computational approaches, we investigate the biological mechanisms governing parasite development, dormancy, and activation.
+      Using high-content imaging, which combines automated microscopy with quantitative image analysis, alongside molecular and computational approaches, we investigate the biological mechanisms governing entry into dormancy, parasite persistence, and the resumption of development.
 
-      Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the **Institut Pasteur de Madagascar** and the **Institut Pasteur du Cambodge (Cambodia)**. These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.
+      Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the Institut Pasteur de Madagascar and the Institut Pasteur du Cambodge (Cambodia). These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.
 
   - id: research-resistance
     title: Drug Tolerance and Resistance
