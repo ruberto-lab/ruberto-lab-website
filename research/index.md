@@ -9,6 +9,7 @@ research_themes:
     title: Host–Parasite Interactions
     nav_image: "/images/icon-host-parasite-v2.png"
     nav_icon: "fa-solid fa-circle-nodes"
+
     image: "/images/research-host-parasite.jpg"
     image_alt: "Fluorescence microscopy and single-cell transcriptomic profiles of Plasmodium vivax-infected primary hepatocytes"
     image_title: "Host–Parasite Interactions"
@@ -27,6 +28,27 @@ research_themes:
       Single-cell transcriptomic data: Ruberto et al. (2022),
       Frontiers in Cellular and Infection Microbiology,
       doi:10.3389/fcimb.2022.986314.
+
+    second_image: "/images/research-host-naegleria.jpg"
+    second_image_alt: "Fluorescence microscopy and spatial transcriptomics of brain tissue during experimental primary amoebic meningoencephalitis"
+    second_image_title: "Host Responses During Experimental PAM"
+    second_image_context: >-
+      We seek to understand how the brain responds to
+      *Naegleria fowleri* infection and how these responses
+      contribute to the progression of primary amoebic
+      meningoencephalitis (PAM). By integrating fluorescence
+      microscopy and spatial transcriptomics, we aim to uncover
+      the cellular and molecular processes that shape disease
+      progression, identify host factors associated with
+      infection, and inform new therapeutic strategies.
+
+      The images highlight the spatial distribution of amoebae
+      (green), microglia (red), and biological pathways associated
+      with the host response to infection.
+
+      Images adapted from our 2026 preprint
+      (DOI: 10.64898/2026.11.18.767516).
+
     flip: false
     question: "How do parasites interact with their hosts, and how does the host respond to infection?"
     body: |
@@ -55,7 +77,9 @@ research_themes:
       Resumption of blood-stage parasite growth following treatment
       can lead to recrudescence, whereas activation of hypnozoites
       can lead to malaria relapse.
-      Blood-stage microscopy images adapted from from Barrett, Kyle, et al. Nat Rev Micro. (2020). Accompanying schematics are not to scale.
+      Blood-stage microscopy images adapted from Barrett, Kyle,
+      et al. Nat Rev Micro. (2020).
+      Accompanying schematics are not to scale.
     flip: true
     question: "How do parasites persist within their hosts and survive drug treatment?"
     body: |
@@ -397,9 +421,6 @@ research_themes:
 
 @media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
 
-  /* Expand the research sections beyond the
-     template's standard content width */
-
   .research-theme:has(.research-feature) {
     width: min(1200px, calc(100vw - 80px));
     max-width: none;
@@ -407,8 +428,6 @@ research_themes:
     left: 50%;
     transform: translateX(-50%);
   }
-
-  /* Reduce spacing beneath section headings */
 
   .research-theme h2 {
     margin-bottom: 15px;
@@ -448,23 +467,16 @@ research_themes:
     text-align: left;
   }
 
-  /* Prevent the research question box from
-     extending behind the floating image */
-
   .research-question {
     overflow: hidden;
     margin-top: 0;
   }
 
-  /* Remove unnecessary spacing above the first
-     paragraph of each research theme */
-
   .research-copy > p:first-child {
     margin-top: 0;
   }
 
-  /* Allow full-size image cards while accounting
-     for the image context button */
+  /* Full-size image cards */
 
   .research-flip-card {
     width: 100%;
@@ -486,8 +498,6 @@ research_themes:
     flex: 0 0 35px;
   }
 
-  /* Improve readability of image descriptions */
-
   .research-image-description {
     font-size: 15px;
     line-height: 1.6;
@@ -505,13 +515,62 @@ research_themes:
 
 
 /* ==================================================
+   RESEARCH THEMES WITH TWO IMAGES
+   ================================================== */
+
+/* Show both images beneath the section title.
+   The research text follows beneath the images. */
+
+.research-feature.has-two-images {
+  display: block;
+}
+
+.research-feature.has-two-images .research-media {
+  float: none;
+  width: 100%;
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 25px;
+}
+
+.research-feature.has-two-images .research-copy {
+  width: 100%;
+}
+
+.research-feature.has-two-images .research-flip-card {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Stack the two images on smaller screens */
+
+@media (max-width: 760px) {
+
+  .research-feature.has-two-images .research-media {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .research-feature.has-two-images .research-flip-card {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+}
+
+
+/* ==================================================
    ACCESSIBILITY: REDUCED MOTION
    ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
+
   .research-flip-inner {
     transition: none;
   }
+
 }
 
 </style>
@@ -582,81 +641,107 @@ Our research is organized around three interconnected themes that link host–pa
 
   <h2>{{ theme.title }}</h2>
 
-  <div class="research-feature {% if theme.flip %}is-reversed{% endif %}">
+  <div class="research-feature {% if theme.flip %}is-reversed{% endif %} {% if theme.second_image %}has-two-images{% endif %}">
 
     <div class="research-media">
 
-      {% assign research_image = site.static_files
-        | where: "path", theme.image
-        | first %}
+      {% assign image_count = 1 %}
 
-      <button
-        type="button"
-        class="research-flip-card"
-        aria-expanded="false"
-        aria-controls="{{ theme.id }}-image-context"
-        aria-label="Show image context: {{ theme.image_title | escape }}"
-        data-image-title="{{ theme.image_title | escape }}">
+      {% if theme.second_image %}
+        {% assign image_count = 2 %}
+      {% endif %}
 
-        <span class="research-flip-inner">
+      {% for image_number in (1..image_count) %}
 
-          <!-- FRONT: RESEARCH IMAGE -->
+        {% if image_number == 1 %}
 
-          <span class="research-flip-face research-flip-front"
-                aria-hidden="false">
+          {% assign current_image = theme.image %}
+          {% assign current_alt = theme.image_alt %}
+          {% assign current_title = theme.image_title %}
+          {% assign current_context = theme.image_context %}
 
-            {% if research_image %}
+        {% else %}
 
-              <img
-                src="{{ theme.image | relative_url }}"
-                alt="{{ theme.image_alt | escape }}"
-                loading="lazy">
+          {% assign current_image = theme.second_image %}
+          {% assign current_alt = theme.second_image_alt %}
+          {% assign current_title = theme.second_image_title %}
+          {% assign current_context = theme.second_image_context %}
 
-            {% else %}
+        {% endif %}
 
-              <span class="research-image-placeholder">
+        {% assign research_image = site.static_files
+          | where: "path", current_image
+          | first %}
 
-                {% include icon.html icon="fa-regular fa-image" %}
+        <button
+          type="button"
+          class="research-flip-card"
+          aria-expanded="false"
+          aria-controls="{{ theme.id }}-image-context-{{ image_number }}"
+          aria-label="Show image context: {{ current_title | escape }}"
+          data-image-title="{{ current_title | escape }}">
 
-                <span>Research image coming soon</span>
+          <span class="research-flip-inner">
 
+            <!-- FRONT: RESEARCH IMAGE -->
+
+            <span class="research-flip-face research-flip-front"
+                  aria-hidden="false">
+
+              {% if research_image %}
+
+                <img
+                  src="{{ current_image | relative_url }}"
+                  alt="{{ current_alt | escape }}"
+                  loading="lazy">
+
+              {% else %}
+
+                <span class="research-image-placeholder">
+
+                  {% include icon.html icon="fa-regular fa-image" %}
+
+                  <span>Research image coming soon</span>
+
+                </span>
+
+              {% endif %}
+
+              <span class="research-image-action">
+                Click for image context
               </span>
 
-            {% endif %}
+            </span>
 
-            <span class="research-image-action">
-              Click for image context
+
+            <!-- BACK: IMAGE DESCRIPTION -->
+
+            <span class="research-flip-face research-flip-back"
+                  id="{{ theme.id }}-image-context-{{ image_number }}"
+                  aria-hidden="true">
+
+              <span class="research-image-title">
+                {{ current_title | escape }}
+              </span>
+
+              <span class="research-image-description">
+                {{ current_context
+                  | markdownify
+                  | remove: "<p>"
+                  | remove: "</p>" }}
+              </span>
+
+              <span class="research-image-return">
+                Click to return to image
+              </span>
+
             </span>
 
           </span>
 
+        </button>
 
-          <!-- BACK: IMAGE DESCRIPTION -->
-
-          <span class="research-flip-face research-flip-back"
-                id="{{ theme.id }}-image-context"
-                aria-hidden="true">
-
-            <span class="research-image-title">
-              {{ theme.image_title | escape }}
-            </span>
-
-            <span class="research-image-description">
-              {{ theme.image_context
-                | markdownify
-                | remove: "<p>"
-                | remove: "</p>" }}
-            </span>
-
-            <span class="research-image-return">
-              Click to return to image
-            </span>
-
-          </span>
-
-        </span>
-
-      </button>
+      {% endfor %}
 
     </div>
 
