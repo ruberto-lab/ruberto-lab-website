@@ -12,21 +12,34 @@ research_themes:
 
     image: "/images/research-host-parasite.jpg"
     image_alt: "Fluorescence microscopy and single-cell transcriptomic profiles of Plasmodium vivax-infected primary hepatocytes"
-    image_title: "Host–Parasite Interactions"
+    image_title: "Vivax malaria in the liver"
     image_context: >-
-      Fluorescence microscopy of primary human hepatocytes infected with
-      *Plasmodium vivax* reveals multinucleated schizonts (upper image)
-      and uninucleate hypnozoites (lower image).
-      The green signal corresponds to staining with a PvUIS4 antibody,
-      highlighting the parasitophorous vacuole membrane, while blue
-      indicates host and parasite nuclei.
-      The red signal highlights a host factor detected within the
-      cytoplasm of infected hepatocytes and localizing to the parasite
-      cytoplasm.
-      The accompanying t-SNE plots identify hepatocytes infected with
-      schizonts (light blue) or hypnozoites (teal).
-      Single-cell transcriptomic data: Ruberto et al. (2022),
-      Frontiers in Cellular and Infection Microbiology,
+      We seek to understand how interactions between malaria
+      parasites and human hepatocytes influence parasite
+      development, with particular interest in hypnozoites,
+      the enigmatic, dormant liver-stage forms of
+      *Plasmodium vivax*. These elusive parasites can persist
+      within liver cells for extended periods before resuming
+      development and causing relapsing malaria. Despite their
+      clinical significance, their biology remains poorly
+      understood, and few drugs are effective at eliminating them.
+      By integrating fluorescence microscopy and single-cell
+      transcriptomics, we aim to identify host factors and
+      molecular pathways that support parasite development
+      and persistence, ultimately revealing new therapeutic
+      vulnerabilities.
+
+      The fluorescence images highlight multinucleated schizonts
+      (upper) and uninucleate hypnozoites (lower).
+      Staining identifies the parasitophorous vacuole membrane
+      (green; PvUIS4), host and parasite nuclei (blue), and a
+      host factor localizing to the cytoplasm of infected
+      hepatocytes and parasites (red).
+      The accompanying t-SNE plots highlight hepatocytes infected
+      with schizonts (light blue) or hypnozoites (teal).
+
+      Single-cell transcriptomic data adapted from Ruberto et al.
+      (2022), Frontiers in Cellular and Infection Microbiology,
       doi:10.3389/fcimb.2022.986314.
 
     second_image: "/images/research-host-naegleria.jpg"
