@@ -76,7 +76,7 @@ research_themes:
     image_alt: "Integrated drug discovery workflow featuring medicinal chemistry, automated screening, pin-tool compound transfer, 384-well microplates, high-content imaging, and quantitative analysis"
     image_title: "Integrated Drug Discovery Workflow"
     image_context: >-
-    We work with medicinal chemists to identify and develop
+      We work with medicinal chemists to identify and develop
       small molecules with antiparasitic activity. Using automated
       liquid handling and pin-tool compound transfer, we perform
       high-throughput screening in 384-well microplates.
@@ -87,7 +87,10 @@ research_themes:
       in parasite responses, we help guide the refinement and
       prioritization of promising drug candidates.
       The circular workflow reflects the iterative nature of our
-      drug discovery efforts.
+      drug discovery efforts. The monitor displays a screening
+      heatmap supplied by the lab, while the molecular scaffolds,
+      reconstructed imagery, dose–response curves, and shaded
+      variability ribbons are illustrative.
     flip: false
     question: "How can we identify new treatments for parasitic infectious diseases?"
     body: |
@@ -387,6 +390,91 @@ research_themes:
   }
 
 }
+
+
+/* ==================================================
+   ENHANCED DESKTOP RESEARCH LAYOUT
+   ================================================== */
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  /* Expand the research sections beyond the
+     template's standard content width */
+
+  .research-theme:has(.research-feature) {
+    width: min(1200px, calc(100vw - 80px));
+    max-width: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Increase spacing between images and text */
+
+  .research-feature {
+    gap: 40px;
+    align-items: center;
+    margin: 30px 0;
+  }
+
+  /* Allocate more space to research images */
+
+  .research-media {
+    flex: 0 0 55%;
+    min-width: 0;
+  }
+
+  /* Allocate the remaining space to the text */
+
+  .research-copy {
+    flex: 1 1 0%;
+    min-width: 0;
+  }
+
+  /* Allow full-size image cards while accounting
+     for the image context button */
+
+  .research-flip-card {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: auto;
+    min-height: 0;
+    padding-top: calc(75% + 35px);
+  }
+
+  .research-flip-front img {
+    width: 100%;
+    height: calc(100% - 35px);
+    object-fit: contain;
+  }
+
+  .research-image-action {
+    box-sizing: border-box;
+    flex: 0 0 35px;
+  }
+
+  /* Improve readability of image descriptions */
+
+  .research-image-description {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .research-image-title {
+    font-size: 18px;
+  }
+
+  .research-flip-back {
+    padding: 24px;
+  }
+
+}
+
+
+/* ==================================================
+   ACCESSIBILITY: REDUCED MOTION
+   ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
   .research-flip-inner {
