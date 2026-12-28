@@ -76,20 +76,18 @@ research_themes:
     image_alt: "Integrated drug discovery workflow featuring medicinal chemistry, automated screening, pin-tool compound transfer, 384-well microplates, high-content imaging, and quantitative analysis"
     image_title: "Integrated Drug Discovery Workflow"
     image_context: >-
-      This conceptual montage illustrates the iterative nature
-      of antiparasitic drug discovery, integrating medicinal
-      chemistry, automated liquid handling, pin-tool compound
-      transfer, and screening in 384-well microplates.
-      Microscopy, high-content imaging, quantitative analysis,
-      and machine learning support the characterization of
-      parasite responses to chemical compounds.
-      The monitor displays a screening heatmap, while the
-      colored dose–response curves illustrate potential differences
-      in parasite susceptibility. Shaded ribbons represent
-      conceptual biological variability between replicates.
-      The molecular scaffolds, reconstructed instrument and
-      microscopy imagery, and dose–response curves are illustrative;
-      the curves do not represent experimental measurements.
+    We work with medicinal chemists to identify and develop
+      small molecules with antiparasitic activity. Using automated
+      liquid handling and pin-tool compound transfer, we perform
+      high-throughput screening in 384-well microplates.
+      We combine microscopy, high-content imaging, quantitative
+      analysis, and machine learning to evaluate how parasites
+      respond to chemical compounds.
+      By characterizing compound activity, potency, and variability
+      in parasite responses, we help guide the refinement and
+      prioritization of promising drug candidates.
+      The circular workflow reflects the iterative nature of our
+      drug discovery efforts.
     flip: false
     question: "How can we identify new treatments for parasitic infectious diseases?"
     body: |
