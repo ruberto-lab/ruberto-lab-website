@@ -8,7 +8,7 @@ aliases:
 links:
   home-page: https://med.fsu.edu/directory/full?directoryID=30463&nav=42
   orcid: 0000-0002-3215-9484
-  linkedin: [anthony-ruberto](https://www.linkedin.com/in/anthony-ruberto-a743a1458)
+  linkedin: anthony-ruberto-a743a1458
 ---
 
 Dr. Anthony Ruberto is an Assistant Professor in the Department of
