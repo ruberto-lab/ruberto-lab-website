@@ -413,8 +413,8 @@ research_themes:
 
   .research-feature {
     gap: 40px;
-    align-items: center;
-    margin: 30px 0;
+    align-items: flex-start;
+    margin: 12px 0 30px;
   }
 
   /* Allocate more space to research images */
