@@ -713,70 +713,52 @@
 
   <section class="background" data-size="page">
     <style>
-
-/* ==================================================
-   HOMEPAGE INTRODUCTION
-   ================================================== */
-
 .home-intro {
-  max-width: 850px;
-  margin: 30px auto 40px;
+  max-width: 950px;
+  margin: 0 auto;
   text-align: center;
 }
 
 .home-headline {
-  font-size: clamp(28px, 3vw, 44px);
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  font-weight: 600;
+  line-height: 1.3;
   letter-spacing: -0.5px;
-  margin: 0 0 24px;
+  margin: 25px 0;
+  color: var(--text);
 }
 
-.home-intro p {
-  font-size: 17px;
+.home-description {
+  max-width: 850px;
+  margin: 25px auto;
+  font-size: 1.05rem;
   line-height: 1.8;
-  max-width: 800px;
-  margin: 15px auto;
 }
-
-
-/* ==================================================
-   HOMEPAGE RESEARCH CARDS
-   ================================================== */
 
 .home-research-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 22px;
-  margin: 40px auto 30px;
-  width: 100%;
+  max-width: 950px;
+  margin: 35px auto;
 }
 
 .home-research-card {
   display: flex;
   flex-direction: column;
-  border: 1px solid #8885;
-  border-radius: 8px;
   overflow: hidden;
-  background: #8881;
-  color: inherit;
-  text-decoration: none;
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease,
-    border-color 0.2s ease;
+  border: 1px solid var(--light-gray);
+  border-radius: 8px;
+  background: var(--background);
+  text-decoration: none !important;
+  color: var(--text) !important;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
 }
 
 .home-research-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 6px 20px #0002;
-  border-color: #888;
-  text-decoration: none;
-}
-
-.home-research-card:focus-visible {
-  outline: 2px solid #888;
-  outline-offset: 4px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
 
 .home-research-card img {
@@ -784,141 +766,74 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
-  background: #fff;
+  background: #ffffff;
   margin: 0;
 }
 
-.home-research-content {
-  padding: 20px 15px;
+.home-research-card-content {
+  padding: 18px 14px;
+  flex-grow: 1;
   text-align: center;
-  flex: 1;
 }
 
-.home-research-content h3 {
-  font-size: 17px;
-  line-height: 1.4;
-  margin: 0 0 12px;
+.home-research-card-title {
+  font-size: 1.05rem;
   font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 10px;
 }
 
-.home-research-content p {
-  font-size: 14px;
+.home-research-card-description {
+  font-size: 0.9rem;
   line-height: 1.6;
-  margin: 0;
+  color: var(--text);
+  opacity: 0.8;
 }
 
-
-/* ==================================================
-   EXPLORE RESEARCH LINK
-   ================================================== */
-
-.home-research-link {
-  text-align: center;
-  margin: 30px auto 40px;
-}
-
-.home-research-link a {
+.home-research-button {
   display: inline-block;
-  padding: 12px 24px;
-  border: 1px solid #888;
+  padding: 12px 26px;
+  margin: 10px auto 25px;
+  border: 1px solid var(--gray);
   border-radius: 5px;
-  color: inherit;
+  color: var(--text) !important;
+  text-decoration: none !important;
   font-weight: 600;
-  text-decoration: none;
-  transition: background 0.2s;
+  transition: background 0.2s ease;
 }
 
-.home-research-link a:hover {
-  background: #8882;
+.home-research-button:hover {
+  background: var(--light-gray);
 }
-
-
-/* ==================================================
-   FUNDING LOGOS
-   ================================================== */
 
 .funding-logos img {
-  max-height: 100px;
   max-width: 160px;
-  width: auto;
+  max-height: 120px;
   object-fit: contain;
 }
 
-
-/* ==================================================
-   DESKTOP LAYOUT
-   ================================================== */
-
-@media (min-width: 1025px) {
-
-  .home-research-grid {
-    width: min(1200px, calc(100vw - 80px));
-    max-width: none;
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
-    gap: 26px;
-  }
-
-  .home-research-content {
-    padding: 24px 20px;
-  }
-
-  .home-research-content h3 {
-    font-size: 19px;
-  }
-
-  .home-research-content p {
-    font-size: 15px;
-  }
-
-}
-
-
-/* ==================================================
-   MOBILE RESPONSIVENESS
-   ================================================== */
-
-@media (max-width: 760px) {
-
-  .home-intro {
-    margin: 20px auto 30px;
-  }
-
-  .home-intro p {
-    font-size: 16px;
-  }
-
+@media (max-width: 768px) {
   .home-research-grid {
     grid-template-columns: 1fr;
-    max-width: 450px;
-    gap: 20px;
+    max-width: 500px;
+    gap: 25px;
   }
 
+  .home-headline {
+    font-size: 1.9rem;
+  }
+
+  .home-description {
+    font-size: 1rem;
+  }
 }
 
-
-/* ==================================================
-   REDUCED MOTION
-   ================================================== */
-
 @media (prefers-reduced-motion: reduce) {
-
   .home-research-card {
     transition: none;
   }
-
-  .home-research-card:hover {
-    transform: none;
-  }
-
 }
-
 </style>
-
-<!-- ==================================================
-     INTRODUCTION
-     ================================================== -->
 
 <div class="home-intro">
 
@@ -927,87 +842,79 @@
     to advance therapeutic discovery.
   </h1>
 
-  <p>
-    We investigate how parasites interact with their hosts,
-    persist during infection, and survive drug treatment.
-    By integrating cellular and molecular biology, advanced
-    imaging, 'omics, and drug discovery, we seek to identify
-    new therapeutic opportunities for parasitic infectious
-    diseases.
-  </p>
-
-  <p>
-    Our current research focuses primarily on malaria parasites
-    (<em>Plasmodium</em> spp.) and the pathogenic free-living amoeba
-    <em>Naegleria fowleri</em>.
+  <p class="home-description">
+    The Ruberto Lab brings together expertise in cellular and
+    molecular biology, 'omics, and drug discovery to investigate
+    pathogen biology and treatment response. We study the
+    development, persistence, drug resistance, and therapeutic
+    vulnerabilities of parasites and other human pathogens.
+    Through collaborative and interdisciplinary research, we aim
+    to identify new biological targets and support the development
+    of more effective treatments for infectious diseases.
   </p>
 
 </div>
-
-<!-- ==================================================
-     RESEARCH PAGE URL
-     ================================================== -->
-
-<!-- ==================================================
-     RESEARCH THEMES
-     ================================================== -->
 
 <div class="home-research-grid">
 
-  <!-- HOST–PARASITE INTERACTIONS -->
+  <!-- Host–Parasite Interactions -->
 
   <a class="home-research-card" href="/research/#research-host">
 
-    <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomics of malaria-infected hepatocytes">
+    <img src="/images/home-host-parasite-pair.png" alt="Fluorescence microscopy of Plasmodium vivax in a hepatocyte and Naegleria fowleri infection in brain tissue">
 
-    <div class="home-research-content">
+    <div class="home-research-card-content">
 
-      <h3>Host–Parasite Interactions</h3>
+      <div class="home-research-card-title">
+        Host–Parasite Interactions
+      </div>
 
-      <p>
+      <div class="home-research-card-description">
         Understanding how parasites interact with their hosts
-        and how these interactions shape infection and disease.
-      </p>
+        and contribute to disease.
+      </div>
 
     </div>
 
   </a>
 
-
-  <!-- PARASITE DORMANCY, DRUG TOLERANCE AND RESISTANCE -->
+  <!-- Parasite Dormancy, Drug Tolerance and Resistance -->
 
   <a class="home-research-card" href="/research/#research-dormancy">
 
-    <img src="/images/research-dormancy.jpg" alt="Blood-stage malaria parasite dormancy and liver-stage hypnozoites">
+    <img src="/images/home-dormancy.svg" alt="Illustration of parasite dormancy, persistence, and drug tolerance">
 
-    <div class="home-research-content">
+    <div class="home-research-card-content">
 
-      <h3>Parasite Dormancy, Drug Tolerance and Resistance</h3>
+      <div class="home-research-card-title">
+        Parasite Dormancy, Drug Tolerance and Resistance
+      </div>
 
-      <p>
-        Investigating how parasites persist, survive drug
-        exposure, and contribute to recurrent infections.
-      </p>
+      <div class="home-research-card-description">
+        Investigating how parasites persist, survive treatment,
+        and contribute to recurrent infections.
+      </div>
 
     </div>
 
   </a>
 
-
-  <!-- DRUG DISCOVERY AND THERAPEUTIC DEVELOPMENT -->
+  <!-- Drug Discovery and Therapeutic Development -->
 
   <a class="home-research-card" href="/research/#research-discovery">
 
-    <img src="/images/research-drug-discovery.jpg" alt="Integrated antiparasitic drug discovery and automated screening workflow">
+    <img src="/images/research-drug-discovery.jpg" alt="Antiparasitic drug discovery incorporating automated screening, microscopy, and quantitative analysis">
 
-    <div class="home-research-content">
+    <div class="home-research-card-content">
 
-      <h3>Drug Discovery and Therapeutic Development</h3>
+      <div class="home-research-card-title">
+        Drug Discovery and Therapeutic Development
+      </div>
 
-      <p>
+      <div class="home-research-card-description">
         Identifying therapeutic vulnerabilities and advancing
-        promising compounds through collaborative research.
-      </p>
+        promising antiparasitic compounds.
+      </div>
 
     </div>
 
@@ -1015,22 +922,13 @@
 
 </div>
 
-<!-- ==================================================
-     EXPLORE OUR RESEARCH
-     ================================================== -->
+<div class="home-intro">
 
-<div class="home-research-link">
-
-  <a href="/research/">
-    Explore our research
-    <i class="icon fa-solid fa-arrow-right"></i>
+  <a class="home-research-button" href="/research/">
+    Explore our research →
   </a>
 
 </div>
-
-<!-- ==================================================
-     FUNDING
-     ================================================== -->
   </section>
 
   
@@ -1046,7 +944,9 @@
 
 <h2 id="funding">Funding</h2>
 
-<p>We gratefully acknowledge support from the National Institutes of Health – National Institute of Allergy and Infectious Diseases (NIAID) and Florida State University.</p>
+<p>We gratefully acknowledge support from the National Institutes
+of Health – National Institute of Allergy and Infectious Diseases
+(NIAID) and Florida State University.</p>
 
 <div class="funding-logos">
   <div class="grid" data-style="">
