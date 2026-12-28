@@ -1005,9 +1005,6 @@
 
 @media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
 
-  /* Expand the research sections beyond the
-     template's standard content width */
-
   .research-theme:has(.research-feature) {
     width: min(1200px, calc(100vw - 80px));
     max-width: none;
@@ -1015,8 +1012,6 @@
     left: 50%;
     transform: translateX(-50%);
   }
-
-  /* Reduce spacing beneath section headings */
 
   .research-theme h2 {
     margin-bottom: 15px;
@@ -1056,23 +1051,16 @@
     text-align: left;
   }
 
-  /* Prevent the research question box from
-     extending behind the floating image */
-
   .research-question {
     overflow: hidden;
     margin-top: 0;
   }
 
-  /* Remove unnecessary spacing above the first
-     paragraph of each research theme */
-
   .research-copy > p:first-child {
     margin-top: 0;
   }
 
-  /* Allow full-size image cards while accounting
-     for the image context button */
+  /* Full-size image cards */
 
   .research-flip-card {
     width: 100%;
@@ -1094,8 +1082,6 @@
     flex: 0 0 35px;
   }
 
-  /* Improve readability of image descriptions */
-
   .research-image-description {
     font-size: 15px;
     line-height: 1.6;
@@ -1113,13 +1099,62 @@
 
 
 /* ==================================================
+   RESEARCH THEMES WITH TWO IMAGES
+   ================================================== */
+
+/* Show both images beneath the section title.
+   The research text follows beneath the images. */
+
+.research-feature.has-two-images {
+  display: block;
+}
+
+.research-feature.has-two-images .research-media {
+  float: none;
+  width: 100%;
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 25px;
+}
+
+.research-feature.has-two-images .research-copy {
+  width: 100%;
+}
+
+.research-feature.has-two-images .research-flip-card {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Stack the two images on smaller screens */
+
+@media (max-width: 760px) {
+
+  .research-feature.has-two-images .research-media {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .research-feature.has-two-images .research-flip-card {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+}
+
+
+/* ==================================================
    ACCESSIBILITY: REDUCED MOTION
    ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
+
   .research-flip-inner {
     transition: none;
   }
+
 }
 
 </style>
@@ -1231,55 +1266,117 @@
 
   <h2>Host–Parasite Interactions</h2>
 
-  <div class="research-feature ">
+  <div class="research-feature  has-two-images">
 
     <div class="research-media">
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context" aria-label="Show image context: Host–Parasite Interactions" data-image-title="Host–Parasite Interactions">
+      
 
-        <span class="research-flip-inner">
+      
 
-          <!-- FRONT: RESEARCH IMAGE -->
+        
 
-          <span class="research-flip-face research-flip-front" aria-hidden="false">
+        
 
-            
+        <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context-1" aria-label="Show image context: Host–Parasite Interactions" data-image-title="Host–Parasite Interactions">
 
-              <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomic profiles of Plasmodium vivax-infected primary hepatocytes" loading="lazy">
+          <span class="research-flip-inner">
 
-            
+            <!-- FRONT: RESEARCH IMAGE -->
 
-            <span class="research-image-action">
-              Click for image context
+            <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+              
+
+                <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomic profiles of Plasmodium vivax-infected primary hepatocytes" loading="lazy">
+
+              
+
+              <span class="research-image-action">
+                Click for image context
+              </span>
+
+            </span>
+
+
+            <!-- BACK: IMAGE DESCRIPTION -->
+
+            <span class="research-flip-face research-flip-back" id="research-host-image-context-1" aria-hidden="true">
+
+              <span class="research-image-title">
+                Host–Parasite Interactions
+              </span>
+
+              <span class="research-image-description">
+                <p>Fluorescence microscopy of primary human hepatocytes infected with <em>Plasmodium vivax</em> reveals multinucleated schizonts (upper image) and uninucleate hypnozoites (lower image). The green signal corresponds to staining with a PvUIS4 antibody, highlighting the parasitophorous vacuole membrane, while blue indicates host and parasite nuclei. The red signal highlights a host factor detected within the cytoplasm of infected hepatocytes and localizing to the parasite cytoplasm. The accompanying t-SNE plots identify hepatocytes infected with schizonts (light blue) or hypnozoites (teal). Single-cell transcriptomic data: Ruberto et al. (2022), Frontiers in Cellular and Infection Microbiology, doi:10.3389/fcimb.2022.986314.</p>
+
+              </span>
+
+              <span class="research-image-return">
+                Click to return to image
+              </span>
+
             </span>
 
           </span>
 
+        </button>
 
-          <!-- BACK: IMAGE DESCRIPTION -->
+      
 
-          <span class="research-flip-face research-flip-back" id="research-host-image-context" aria-hidden="true">
+        
 
-            <span class="research-image-title">
-              Host–Parasite Interactions
+        
+
+        <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context-2" aria-label="Show image context: Host Responses During Experimental PAM" data-image-title="Host Responses During Experimental PAM">
+
+          <span class="research-flip-inner">
+
+            <!-- FRONT: RESEARCH IMAGE -->
+
+            <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+              
+
+                <img src="/images/research-host-naegleria.jpg" alt="Fluorescence microscopy and spatial transcriptomics of brain tissue during experimental primary amoebic meningoencephalitis" loading="lazy">
+
+              
+
+              <span class="research-image-action">
+                Click for image context
+              </span>
+
             </span>
 
-            <span class="research-image-description">
-              <p>Fluorescence microscopy of primary human hepatocytes infected with <em>Plasmodium vivax</em> reveals multinucleated schizonts (upper image) and uninucleate hypnozoites (lower image). The green signal corresponds to staining with a PvUIS4 antibody, highlighting the parasitophorous vacuole membrane, while blue indicates host and parasite nuclei. The red signal highlights a host factor detected within the cytoplasm of infected hepatocytes and localizing to the parasite cytoplasm. The accompanying t-SNE plots identify hepatocytes infected with schizonts (light blue) or hypnozoites (teal). Single-cell transcriptomic data: Ruberto et al. (2022), Frontiers in Cellular and Infection Microbiology, doi:10.3389/fcimb.2022.986314.</p>
 
-            </span>
+            <!-- BACK: IMAGE DESCRIPTION -->
 
-            <span class="research-image-return">
-              Click to return to image
+            <span class="research-flip-face research-flip-back" id="research-host-image-context-2" aria-hidden="true">
+
+              <span class="research-image-title">
+                Host Responses During Experimental PAM
+              </span>
+
+              <span class="research-image-description">
+                <p>We seek to understand how the brain responds to <em>Naegleria fowleri</em> infection and how these responses contribute to the progression of primary amoebic meningoencephalitis (PAM). By integrating fluorescence microscopy and spatial transcriptomics, we aim to uncover the cellular and molecular processes that shape disease progression, identify host factors associated with infection, and inform new therapeutic strategies.
+The images highlight the spatial distribution of amoebae (green), microglia (red), and biological pathways associated with the host response to infection.
+Images adapted from our 2026 preprint (DOI: 10.64898/2026.11.18.767516).</p>
+
+              </span>
+
+              <span class="research-image-return">
+                Click to return to image
+              </span>
+
             </span>
 
           </span>
 
-        </span>
+        </button>
 
-      </button>
+      
 
     </div>
 
@@ -1321,55 +1418,65 @@
 
   <h2>Parasite Dormancy, Drug Tolerance and Resistance</h2>
 
-  <div class="research-feature is-reversed">
+  <div class="research-feature is-reversed ">
 
     <div class="research-media">
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-dormancy-image-context" aria-label="Show image context: Blood- and Liver-Stage Parasite Dormancy" data-image-title="Blood- and Liver-Stage Parasite Dormancy">
+      
 
-        <span class="research-flip-inner">
+      
 
-          <!-- FRONT: RESEARCH IMAGE -->
+        
 
-          <span class="research-flip-face research-flip-front" aria-hidden="false">
+        
 
-            
+        <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-dormancy-image-context-1" aria-label="Show image context: Blood- and Liver-Stage Parasite Dormancy" data-image-title="Blood- and Liver-Stage Parasite Dormancy">
 
-              <img src="/images/research-dormancy.jpg" alt="Comparison of drug-induced blood-stage Plasmodium falciparum dormancy and liver-stage Plasmodium vivax hypnozoites" loading="lazy">
+          <span class="research-flip-inner">
 
-            
+            <!-- FRONT: RESEARCH IMAGE -->
 
-            <span class="research-image-action">
-              Click for image context
+            <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+              
+
+                <img src="/images/research-dormancy.jpg" alt="Comparison of drug-induced blood-stage Plasmodium falciparum dormancy and liver-stage Plasmodium vivax hypnozoites" loading="lazy">
+
+              
+
+              <span class="research-image-action">
+                Click for image context
+              </span>
+
+            </span>
+
+
+            <!-- BACK: IMAGE DESCRIPTION -->
+
+            <span class="research-flip-face research-flip-back" id="research-dormancy-image-context-1" aria-hidden="true">
+
+              <span class="research-image-title">
+                Blood- and Liver-Stage Parasite Dormancy
+              </span>
+
+              <span class="research-image-description">
+                <p>Giemsa-stained blood-stage <em>Plasmodium falciparum</em> parasites before and after artemisinin exposure illustrate morphological changes associated with drug-induced dormancy, including reduced cytoplasm and condensed chromatin. The fluorescence microscopy image shows a <em>Plasmodium vivax</em> hypnozoite within a hepatocyte. The green signal highlights the parasitophorous vacuole membrane stained with a PvUIS4 antibody, while blue indicates nuclei. Resumption of blood-stage parasite growth following treatment can lead to recrudescence, whereas activation of hypnozoites can lead to malaria relapse. Blood-stage microscopy images adapted from Barrett, Kyle, et al. Nat Rev Micro. (2020). Accompanying schematics are not to scale.</p>
+
+              </span>
+
+              <span class="research-image-return">
+                Click to return to image
+              </span>
+
             </span>
 
           </span>
 
+        </button>
 
-          <!-- BACK: IMAGE DESCRIPTION -->
-
-          <span class="research-flip-face research-flip-back" id="research-dormancy-image-context" aria-hidden="true">
-
-            <span class="research-image-title">
-              Blood- and Liver-Stage Parasite Dormancy
-            </span>
-
-            <span class="research-image-description">
-              <p>Giemsa-stained blood-stage <em>Plasmodium falciparum</em> parasites before and after artemisinin exposure illustrate morphological changes associated with drug-induced dormancy, including reduced cytoplasm and condensed chromatin. The fluorescence microscopy image shows a <em>Plasmodium vivax</em> hypnozoite within a hepatocyte. The green signal highlights the parasitophorous vacuole membrane stained with a PvUIS4 antibody, while blue indicates nuclei. Resumption of blood-stage parasite growth following treatment can lead to recrudescence, whereas activation of hypnozoites can lead to malaria relapse. Blood-stage microscopy images adapted from from Barrett, Kyle, et al. Nat Rev Micro. (2020). Accompanying schematics are not to scale.</p>
-
-            </span>
-
-            <span class="research-image-return">
-              Click to return to image
-            </span>
-
-          </span>
-
-        </span>
-
-      </button>
+      
 
     </div>
 
@@ -1413,55 +1520,65 @@
 
   <h2>Drug Discovery and Therapeutic Development</h2>
 
-  <div class="research-feature ">
+  <div class="research-feature  ">
 
     <div class="research-media">
 
       
 
-      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-discovery-image-context" aria-label="Show image context: Integrated Drug Discovery Workflow" data-image-title="Integrated Drug Discovery Workflow">
+      
 
-        <span class="research-flip-inner">
+      
 
-          <!-- FRONT: RESEARCH IMAGE -->
+        
 
-          <span class="research-flip-face research-flip-front" aria-hidden="false">
+        
 
-            
+        <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-discovery-image-context-1" aria-label="Show image context: Integrated Drug Discovery Workflow" data-image-title="Integrated Drug Discovery Workflow">
 
-              <img src="/images/research-drug-discovery.jpg" alt="Integrated drug discovery workflow featuring medicinal chemistry, automated screening, pin-tool compound transfer, 384-well microplates, high-content imaging, and quantitative analysis" loading="lazy">
+          <span class="research-flip-inner">
 
-            
+            <!-- FRONT: RESEARCH IMAGE -->
 
-            <span class="research-image-action">
-              Click for image context
+            <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+              
+
+                <img src="/images/research-drug-discovery.jpg" alt="Integrated drug discovery workflow featuring medicinal chemistry, automated screening, pin-tool compound transfer, 384-well microplates, high-content imaging, and quantitative analysis" loading="lazy">
+
+              
+
+              <span class="research-image-action">
+                Click for image context
+              </span>
+
+            </span>
+
+
+            <!-- BACK: IMAGE DESCRIPTION -->
+
+            <span class="research-flip-face research-flip-back" id="research-discovery-image-context-1" aria-hidden="true">
+
+              <span class="research-image-title">
+                Integrated Drug Discovery Workflow
+              </span>
+
+              <span class="research-image-description">
+                <p>We work with medicinal chemists to identify and develop small molecules with antiparasitic activity. Using automated liquid handling and pin-tool compound transfer, we perform high-throughput screening in 384-well microplates. We combine microscopy, high-content imaging, quantitative analysis, and machine learning to evaluate how parasites respond to chemical compounds. By characterizing compound activity, potency, and variability in parasite responses, we help guide the refinement and prioritization of promising drug candidates. The circular workflow reflects the iterative nature of our drug discovery efforts. The monitor displays a screening heatmap supplied by the lab, while the molecular scaffolds, reconstructed imagery, dose–response curves, and shaded variability ribbons are illustrative.</p>
+
+              </span>
+
+              <span class="research-image-return">
+                Click to return to image
+              </span>
+
             </span>
 
           </span>
 
+        </button>
 
-          <!-- BACK: IMAGE DESCRIPTION -->
-
-          <span class="research-flip-face research-flip-back" id="research-discovery-image-context" aria-hidden="true">
-
-            <span class="research-image-title">
-              Integrated Drug Discovery Workflow
-            </span>
-
-            <span class="research-image-description">
-              <p>We work with medicinal chemists to identify and develop small molecules with antiparasitic activity. Using automated liquid handling and pin-tool compound transfer, we perform high-throughput screening in 384-well microplates. We combine microscopy, high-content imaging, quantitative analysis, and machine learning to evaluate how parasites respond to chemical compounds. By characterizing compound activity, potency, and variability in parasite responses, we help guide the refinement and prioritization of promising drug candidates. The circular workflow reflects the iterative nature of our drug discovery efforts. The monitor displays a screening heatmap supplied by the lab, while the molecular scaffolds, reconstructed imagery, dose–response curves, and shaded variability ribbons are illustrative.</p>
-
-            </span>
-
-            <span class="research-image-return">
-              Click to return to image
-            </span>
-
-          </span>
-
-        </span>
-
-      </button>
+      
 
     </div>
 
