@@ -43,21 +43,21 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Ruberto Lab @ FSU</title>
+<title>Research | Ruberto Lab @ FSU</title>
 
 <link rel="icon" href="/images/icon.png">
 
-<meta name="title" content="">
+<meta name="title" content="Research">
 <meta name="description" content="parasitology, omics, drug discovery. Our team brings together expertise in cellular and molecular biology, multi-omics, high-content imaging, and drug discovery to investigate pathogen biology and treatment response. We study the development, persistence, drug resistance, and therapeutic vulnerabilities of parasites and other human pathogens. Through collaborative and interdisciplinary research, we aim to identify new biological targets and support the development of more effective treatments for infectious diseases.">
 
-<meta property="og:title" content="">
+<meta property="og:title" content="Research">
 <meta property="og:site_title" content="Ruberto Lab @ FSU">
 <meta property="og:description" content="parasitology, omics, drug discovery. Our team brings together expertise in cellular and molecular biology, multi-omics, high-content imaging, and drug discovery to investigate pathogen biology and treatment response. We study the development, persistence, drug resistance, and therapeutic vulnerabilities of parasites and other human pathogens. Through collaborative and interdisciplinary research, we aim to identify new biological targets and support the development of more effective treatments for infectious diseases.">
 <meta property="og:url" content="https://www.rubertolab.com">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
-<meta property="twitter:title" content="">
+<meta property="twitter:title" content="Research">
 <meta property="twitter:description" content="parasitology, omics, drug discovery. Our team brings together expertise in cellular and molecular biology, multi-omics, high-content imaging, and drug discovery to investigate pathogen biology and treatment response. We study the development, persistence, drug resistance, and therapeutic vulnerabilities of parasites and other human pathogens. Through collaborative and interdisciplinary research, we aim to identify new biological targets and support the development of more effective treatments for infectious diseases.">
 <meta property="twitter:url" content="https://www.rubertolab.com">
 <meta property="twitter:card" content="summary_large_image">
@@ -73,9 +73,9 @@
     
       "@type": "WebSite",
     
-    "name": "",
+    "name": "Research",
     "description": "parasitology, omics, drug discovery. Our team brings together expertise in cellular and molecular biology, multi-omics, high-content imaging, and drug discovery to investigate pathogen biology and treatment response. We study the development, persistence, drug resistance, and therapeutic vulnerabilities of parasites and other human pathogens. Through collaborative and interdisciplinary research, we aim to identify new biological targets and support the development of more effective treatments for infectious diseases.",
-    "headline": "",
+    "headline": "Research",
     "publisher": {
       "@type": "Organization",
       "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
@@ -662,6 +662,12 @@
     
     
       
+        <a href="/research/" data-tooltip="Research programs and scientific interests">
+          Research
+        </a>
+      
+    
+      
         <a href="/publications/" data-tooltip="Published works">
           Publications
         </a>
@@ -992,6 +998,91 @@
 
 }
 
+
+/* ==================================================
+   ENHANCED DESKTOP RESEARCH LAYOUT
+   ================================================== */
+
+@media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+
+  /* Expand the research sections beyond the
+     template's standard content width */
+
+  .research-theme:has(.research-feature) {
+    width: min(1200px, calc(100vw - 80px));
+    max-width: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* Increase spacing between images and text */
+
+  .research-feature {
+    gap: 40px;
+    align-items: center;
+    margin: 30px 0;
+  }
+
+  /* Allocate more space to research images */
+
+  .research-media {
+    flex: 0 0 55%;
+    min-width: 0;
+  }
+
+  /* Allocate the remaining space to the text */
+
+  .research-copy {
+    flex: 1 1 0%;
+    min-width: 0;
+  }
+
+  /* Allow full-size image cards while accounting
+     for the image context button */
+
+  .research-flip-card {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: auto;
+    min-height: 0;
+    padding-top: calc(75% + 35px);
+  }
+
+  .research-flip-front img {
+    width: 100%;
+    height: calc(100% - 35px);
+    object-fit: contain;
+  }
+
+  .research-image-action {
+    box-sizing: border-box;
+    flex: 0 0 35px;
+  }
+
+  /* Improve readability of image descriptions */
+
+  .research-image-description {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .research-image-title {
+    font-size: 18px;
+  }
+
+  .research-flip-back {
+    padding: 24px;
+  }
+
+}
+
+
+/* ==================================================
+   ACCESSIBILITY: REDUCED MOTION
+   ================================================== */
+
 @media (prefers-reduced-motion: reduce) {
   .research-flip-inner {
     transition: none;
@@ -1013,11 +1104,359 @@
 
   
 
+    
+
+    
+
+    <a href="#research-host">
+
+      
+
+        <img class="research-nav-icon" src="/images/icon-host-parasite-v2.png" alt="" onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+
+      
+
+      <span class="research-nav-fallback" hidden="" aria-hidden="true">
+
+        <i class="icon fa-solid fa-circle-nodes"></i>
+
+      </span>
+
+      <span>Host–Parasite Interactions</span>
+
+    </a>
+
+  
+
+    
+
+    
+
+    <a href="#research-dormancy">
+
+      
+
+        <img class="research-nav-icon" src="/images/icon-dormancy-relapse-v2.png" alt="" onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+
+      
+
+      <span class="research-nav-fallback" hidden="" aria-hidden="true">
+
+        <i class="icon fa-solid fa-arrows-rotate"></i>
+
+      </span>
+
+      <span>Parasite Dormancy, Drug Tolerance and Resistance</span>
+
+    </a>
+
+  
+
+    
+
+    
+
+    <a href="#research-discovery">
+
+      
+
+        <img class="research-nav-icon" src="/images/icon-drug-discovery.png" alt="" onerror="this.hidden=true; this.nextElementSibling.hidden=false;">
+
+      
+
+      <span class="research-nav-fallback" hidden="" aria-hidden="true">
+
+        <i class="icon fa-solid fa-flask-vial"></i>
+
+      </span>
+
+      <span>Drug Discovery and Therapeutic Development</span>
+
+    </a>
+
+  
+
 </div>
 
 <!-- ==================================================
      RESEARCH THEMES
      ================================================== -->
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<div class="research-theme" id="research-host">
+
+  <h2>Host–Parasite Interactions</h2>
+
+  <div class="research-feature ">
+
+    <div class="research-media">
+
+      
+
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-host-image-context" aria-label="Show image context: Host–Parasite Interactions" data-image-title="Host–Parasite Interactions">
+
+        <span class="research-flip-inner">
+
+          <!-- FRONT: RESEARCH IMAGE -->
+
+          <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+            
+
+              <img src="/images/research-host-parasite.jpg" alt="Fluorescence microscopy and single-cell transcriptomic profiles of Plasmodium vivax-infected primary hepatocytes" loading="lazy">
+
+            
+
+            <span class="research-image-action">
+              Click for image context
+            </span>
+
+          </span>
+
+
+          <!-- BACK: IMAGE DESCRIPTION -->
+
+          <span class="research-flip-face research-flip-back" id="research-host-image-context" aria-hidden="true">
+
+            <span class="research-image-title">
+              Host–Parasite Interactions
+            </span>
+
+            <span class="research-image-description">
+              <p>Fluorescence microscopy of primary human hepatocytes infected with <em>Plasmodium vivax</em> reveals multinucleated schizonts (upper image) and uninucleate hypnozoites (lower image). The green signal corresponds to staining with a PvUIS4 antibody, highlighting the parasitophorous vacuole membrane, while blue indicates host and parasite nuclei. The red signal highlights a host factor detected within the cytoplasm of infected hepatocytes and localizing to the parasite cytoplasm. The accompanying t-SNE plots identify hepatocytes infected with schizonts (light blue) or hypnozoites (teal). Single-cell transcriptomic data: Ruberto et al. (2022), Frontiers in Cellular and Infection Microbiology, doi:10.3389/fcimb.2022.986314.</p>
+
+            </span>
+
+            <span class="research-image-return">
+              Click to return to image
+            </span>
+
+          </span>
+
+        </span>
+
+      </button>
+
+    </div>
+
+
+    <!-- RESEARCH THEME TEXT -->
+
+    <div class="research-copy">
+
+      <p class="research-question">
+        How do parasites interact with their hosts, and how does the host respond to infection?
+      </p>
+
+      <p>Interactions between parasites and their hosts influence parasite development, the progression of disease, and infection outcomes.</p>
+
+<p>Our current research investigates how interactions between malaria parasites and liver cells (hepatocytes) influence parasite development, as well as how the brain responds to <em>Naegleria fowleri</em> infection.</p>
+
+<p>By integrating high-content imaging, cellular biology, and single-cell and spatial transcriptomics, we seek to characterize host–parasite interactions at different biological scales, from individual cells to complex tissues.</p>
+
+
+    </div>
+
+  </div>
+
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<div class="research-theme" id="research-dormancy">
+
+  <h2>Parasite Dormancy, Drug Tolerance and Resistance</h2>
+
+  <div class="research-feature is-reversed">
+
+    <div class="research-media">
+
+      
+
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-dormancy-image-context" aria-label="Show image context: Blood- and Liver-Stage Parasite Dormancy" data-image-title="Blood- and Liver-Stage Parasite Dormancy">
+
+        <span class="research-flip-inner">
+
+          <!-- FRONT: RESEARCH IMAGE -->
+
+          <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+            
+
+              <img src="/images/research-dormancy.jpg" alt="Comparison of drug-induced blood-stage Plasmodium falciparum dormancy and liver-stage Plasmodium vivax hypnozoites" loading="lazy">
+
+            
+
+            <span class="research-image-action">
+              Click for image context
+            </span>
+
+          </span>
+
+
+          <!-- BACK: IMAGE DESCRIPTION -->
+
+          <span class="research-flip-face research-flip-back" id="research-dormancy-image-context" aria-hidden="true">
+
+            <span class="research-image-title">
+              Blood- and Liver-Stage Parasite Dormancy
+            </span>
+
+            <span class="research-image-description">
+              <p>Giemsa-stained blood-stage <em>Plasmodium falciparum</em> parasites before and after artemisinin exposure illustrate morphological changes associated with drug-induced dormancy, including reduced cytoplasm and condensed chromatin. The fluorescence microscopy image shows a <em>Plasmodium vivax</em> hypnozoite within a hepatocyte. The green signal highlights the parasitophorous vacuole membrane stained with a PvUIS4 antibody, while blue indicates nuclei. Resumption of blood-stage parasite growth following treatment can lead to recrudescence, whereas activation of hypnozoites can lead to malaria relapse. Blood-stage microscopy adapted from Nature Reviews Microbiology (2020). Accompanying schematics are not to scale.</p>
+
+            </span>
+
+            <span class="research-image-return">
+              Click to return to image
+            </span>
+
+          </span>
+
+        </span>
+
+      </button>
+
+    </div>
+
+
+    <!-- RESEARCH THEME TEXT -->
+
+    <div class="research-copy">
+
+      <p class="research-question">
+        How do parasites persist within their hosts and survive drug treatment?
+      </p>
+
+      <p>The ability of parasites to persist within their hosts and survive drug exposure presents a major challenge to the treatment, control, and elimination of parasitic infectious diseases. Parasite survival can involve genetic mechanisms of resistance, as well as non-genetic processes such as dormancy and reversible drug-tolerant states.</p>
+
+<p>Our current research investigates the cellular and molecular mechanisms governing dormancy in liver-stage <em>Plasmodium vivax</em> and responses to antimalarial drug exposure in blood-stage <em>Plasmodium falciparum</em>. These include biological processes associated with the persistence and activation of hypnozoites, as well as the survival and subsequent resumption of growth of parasites following drug exposure.</p>
+
+<p>By integrating high-content imaging, cellular and molecular biology, single-cell transcriptomics, and epigenomic approaches, we investigate how parasite heterogeneity and regulatory mechanisms contribute to persistence, drug tolerance, and resistance.</p>
+
+<p>Our malaria research benefits from collaborations with colleagues in malaria-endemic regions, including researchers at the <strong>Institut Pasteur de Madagascar</strong> and the <strong>Institut Pasteur du Cambodge (Cambodia)</strong>. These partnerships help connect fundamental parasite biology with research questions relevant to malaria-endemic settings.</p>
+
+
+    </div>
+
+  </div>
+
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<div class="research-theme" id="research-discovery">
+
+  <h2>Drug Discovery and Therapeutic Development</h2>
+
+  <div class="research-feature ">
+
+    <div class="research-media">
+
+      
+
+      <button type="button" class="research-flip-card" aria-expanded="false" aria-controls="research-discovery-image-context" aria-label="Show image context: Integrated Drug Discovery Workflow" data-image-title="Integrated Drug Discovery Workflow">
+
+        <span class="research-flip-inner">
+
+          <!-- FRONT: RESEARCH IMAGE -->
+
+          <span class="research-flip-face research-flip-front" aria-hidden="false">
+
+            
+
+              <img src="/images/research-drug-discovery.jpg" alt="Integrated drug discovery workflow featuring medicinal chemistry, automated screening, pin-tool compound transfer, 384-well microplates, high-content imaging, and quantitative analysis" loading="lazy">
+
+            
+
+            <span class="research-image-action">
+              Click for image context
+            </span>
+
+          </span>
+
+
+          <!-- BACK: IMAGE DESCRIPTION -->
+
+          <span class="research-flip-face research-flip-back" id="research-discovery-image-context" aria-hidden="true">
+
+            <span class="research-image-title">
+              Integrated Drug Discovery Workflow
+            </span>
+
+            <span class="research-image-description">
+              <p>We work with medicinal chemists to identify and develop small molecules with antiparasitic activity. Using automated liquid handling and pin-tool compound transfer, we perform high-throughput screening in 384-well microplates. We combine microscopy, high-content imaging, quantitative analysis, and machine learning to evaluate how parasites respond to chemical compounds. By characterizing compound activity, potency, and variability in parasite responses, we help guide the refinement and prioritization of promising drug candidates. The circular workflow reflects the iterative nature of our drug discovery efforts. The monitor displays a screening heatmap supplied by the lab, while the molecular scaffolds, reconstructed imagery, dose–response curves, and shaded variability ribbons are illustrative.</p>
+
+            </span>
+
+            <span class="research-image-return">
+              Click to return to image
+            </span>
+
+          </span>
+
+        </span>
+
+      </button>
+
+    </div>
+
+
+    <!-- RESEARCH THEME TEXT -->
+
+    <div class="research-copy">
+
+      <p class="research-question">
+        How can we identify new treatments for parasitic infectious diseases?
+      </p>
+
+      <p>The limited availability of safe and effective treatments for several parasitic infectious diseases highlights the need for new therapeutic targets and drug candidates.</p>
+
+<p>Our current drug discovery efforts focus on <em>Plasmodium</em> species and <em>Naegleria fowleri</em>, the causative agent of primary amoebic meningoencephalitis (PAM), a rare but often fatal brain infection.</p>
+
+<p>We integrate automated liquid handling, high-throughput phenotypic screening, and high-content imaging to evaluate the biological activity of chemical compounds. Computational approaches, including quantitative image analysis and machine learning, support the characterization of parasite responses and the identification of promising compounds.</p>
+
+<p>Through collaborations with medicinal chemists at <strong>Northeastern University</strong>, we bring together complementary expertise in parasite biology and medicinal chemistry to characterize and refine promising compounds.</p>
+
+<p>Our goal is to identify therapeutic vulnerabilities, understand how compounds act, and advance potential drug candidates toward further development.</p>
+
+
+    </div>
+
+  </div>
+
+</div>
 
 <!-- ==================================================
      RESEARCH RESOURCES
