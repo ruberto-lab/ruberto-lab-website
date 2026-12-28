@@ -55,8 +55,7 @@ research_themes:
       Resumption of blood-stage parasite growth following treatment
       can lead to recrudescence, whereas activation of hypnozoites
       can lead to malaria relapse.
-      Blood-stage microscopy adapted from Nature Reviews Microbiology
-      (2020). Accompanying schematics are not to scale.
+      Blood-stage microscopy images adapted from from Barrett, Kyle, et al. Nat Rev Micro. (2020). Accompanying schematics are not to scale.
     flip: true
     question: "How do parasites persist within their hosts and survive drug treatment?"
     body: |
@@ -409,26 +408,59 @@ research_themes:
     transform: translateX(-50%);
   }
 
-  /* Increase spacing between images and text */
+  /* Reduce spacing beneath section headings */
+
+  .research-theme h2 {
+    margin-bottom: 15px;
+  }
+
+  /* Enable text wrapping around images */
 
   .research-feature {
-    gap: 40px;
-    align-items: flex-start;
+    display: flow-root;
+    width: 100%;
     margin: 12px 0 30px;
   }
 
-  /* Allocate more space to research images */
+  /* Default image position: left */
 
   .research-media {
-    flex: 0 0 55%;
+    float: left;
+    width: 55%;
     min-width: 0;
+    margin: 0 40px 20px 0;
   }
 
-  /* Allocate the remaining space to the text */
+  /* Alternate image position: right */
+
+  .research-feature.is-reversed .research-media {
+    float: right;
+    margin: 0 0 20px 40px;
+  }
+
+  /* Allow text to flow alongside and beneath images */
 
   .research-copy {
-    flex: 1 1 0%;
+    display: block;
+    width: auto;
     min-width: 0;
+    overflow: visible;
+    text-align: left;
+  }
+
+  /* Prevent the research question box from
+     extending behind the floating image */
+
+  .research-question {
+    overflow: hidden;
+    margin-top: 0;
+  }
+
+  /* Remove unnecessary spacing above the first
+     paragraph of each research theme */
+
+  .research-copy > p:first-child {
+    margin-top: 0;
   }
 
   /* Allow full-size image cards while accounting
