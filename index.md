@@ -213,8 +213,8 @@
 <div class="home-intro">
 
   <h1 class="home-headline">
-    Understanding parasites.<br>
-    Developing better treatments.
+    Deciphering parasite biology<br>
+    to advance therapeutic discovery.
   </h1>
 
   <p>
@@ -239,13 +239,7 @@
      RESEARCH PAGE URL
      ================================================== -->
 
-{% assign research_page = site.pages
-  | where: "title", "Research"
-  | first %}
-
-{% assign research_url = research_page.url
-  | default: "/research/"
-  | relative_url %}
+{% assign research_url = "/research/" | relative_url %}
 
 
 <!-- ==================================================
@@ -300,7 +294,7 @@
   </a>
 
 
-  <!-- DRUG DISCOVERY -->
+  <!-- DRUG DISCOVERY AND THERAPEUTIC DEVELOPMENT -->
 
   <a class="home-research-card"
      href="{{ research_url }}#research-discovery">
@@ -324,6 +318,10 @@
 
 </div>
 
+
+<!-- ==================================================
+     EXPLORE OUR RESEARCH
+     ================================================== -->
 
 <div class="home-research-link">
 
